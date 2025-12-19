@@ -1,0 +1,5148 @@
+
+(venv) C:\Stable Diffusion A1111\stable-diffusion-webui>tree
+Folder PATH listing for volume Windows
+Volume serial number is 0EF0-655B
+C:.
+├───.github
+│   ├───ISSUE_TEMPLATE
+│   └───workflows
+├───configs
+├───embeddings
+├───extensions
+├───extensions-builtin
+│   ├───canvas-zoom-and-pan
+│   │   ├───javascript
+│   │   └───scripts
+│   ├───extra-options-section
+│   │   └───scripts
+│   ├───hypertile
+│   │   └───scripts
+│   ├───LDSR
+│   │   ├───scripts
+│   │   └───__pycache__
+│   ├───Lora
+│   │   ├───scripts
+│   │   └───__pycache__
+│   ├───mobile
+│   │   └───javascript
+│   ├───postprocessing-for-training
+│   │   └───scripts
+│   ├───prompt-bracket-checker
+│   │   └───javascript
+│   ├───ScuNET
+│   │   ├───scripts
+│   │   └───__pycache__
+│   ├───soft-inpainting
+│   │   └───scripts
+│   └───SwinIR
+│       ├───scripts
+│       └───__pycache__
+├───html
+├───javascript
+├───localizations
+├───models
+│   ├───deepbooru
+│   ├───hypernetworks
+│   ├───karlo
+│   ├───Stable-diffusion
+│   ├───VAE
+│   └───VAE-approx
+├───modules
+│   ├───api
+│   ├───hypernetworks
+│   │   └───__pycache__
+│   ├───models
+│   │   ├───diffusion
+│   │   │   └───uni_pc
+│   │   │       └───__pycache__
+│   │   └───sd3
+│   ├───processing_scripts
+│   ├───textual_inversion
+│   │   └───__pycache__
+│   └───__pycache__
+├───repositories
+│   ├───BLIP
+│   │   ├───configs
+│   │   ├───data
+│   │   ├───models
+│   │   └───transform
+│   ├───generative-models
+│   │   ├───.github
+│   │   │   └───workflows
+│   │   ├───assets
+│   │   ├───configs
+│   │   │   ├───example_training
+│   │   │   │   ├───autoencoder
+│   │   │   │   │   └───kl-f4
+│   │   │   │   └───toy
+│   │   │   └───inference
+│   │   ├───data
+│   │   ├───model_licenses
+│   │   ├───requirements
+│   │   ├───scripts
+│   │   │   ├───demo
+│   │   │   ├───tests
+│   │   │   └───util
+│   │   │       └───detection
+│   │   ├───sgm
+│   │   │   ├───data
+│   │   │   ├───inference
+│   │   │   ├───models
+│   │   │   │   └───__pycache__
+│   │   │   ├───modules
+│   │   │   │   ├───autoencoding
+│   │   │   │   │   ├───losses
+│   │   │   │   │   ├───lpips
+│   │   │   │   │   │   ├───loss
+│   │   │   │   │   │   │   └───__pycache__
+│   │   │   │   │   │   ├───model
+│   │   │   │   │   │   └───__pycache__
+│   │   │   │   │   ├───regularizers
+│   │   │   │   │   │   └───__pycache__
+│   │   │   │   │   └───__pycache__
+│   │   │   │   ├───diffusionmodules
+│   │   │   │   │   └───__pycache__
+│   │   │   │   ├───distributions
+│   │   │   │   │   └───__pycache__
+│   │   │   │   ├───encoders
+│   │   │   │   │   └───__pycache__
+│   │   │   │   └───__pycache__
+│   │   │   └───__pycache__
+│   │   └───tests
+│   │       └───inference
+│   ├───k-diffusion
+│   │   ├───.github
+│   │   │   └───workflows
+│   │   ├───configs
+│   │   └───k_diffusion
+│   │       ├───models
+│   │       │   └───__pycache__
+│   │       └───__pycache__
+│   ├───MiDaS
+│   │   ├───figures
+│   │   ├───input
+│   │   ├───midas
+│   │   │   └───backbones
+│   │   ├───mobile
+│   │   │   ├───android
+│   │   │   │   ├───app
+│   │   │   │   │   └───src
+│   │   │   │   │       ├───androidTest
+│   │   │   │   │       │   ├───assets
+│   │   │   │   │       │   └───java
+│   │   │   │   │       │       └───org
+│   │   │   │   │       │           └───tensorflow
+│   │   │   │   │       │               └───lite
+│   │   │   │   │       │                   └───examples
+│   │   │   │   │       │                       └───classification
+│   │   │   │   │       └───main
+│   │   │   │   │           ├───java
+│   │   │   │   │           │   └───org
+│   │   │   │   │           │       └───tensorflow
+│   │   │   │   │           │           └───lite
+│   │   │   │   │           │               └───examples
+│   │   │   │   │           │                   └───classification
+│   │   │   │   │           │                       ├───customview
+│   │   │   │   │           │                       └───env
+│   │   │   │   │           └───res
+│   │   │   │   │               ├───drawable
+│   │   │   │   │               ├───drawable-hdpi
+│   │   │   │   │               ├───drawable-mdpi
+│   │   │   │   │               ├───drawable-v24
+│   │   │   │   │               ├───drawable-xxhdpi
+│   │   │   │   │               ├───layout
+│   │   │   │   │               ├───mipmap-anydpi-v26
+│   │   │   │   │               ├───mipmap-hdpi
+│   │   │   │   │               ├───mipmap-mdpi
+│   │   │   │   │               ├───mipmap-xhdpi
+│   │   │   │   │               ├───mipmap-xxhdpi
+│   │   │   │   │               ├───mipmap-xxxhdpi
+│   │   │   │   │               └───values
+│   │   │   │   ├───gradle
+│   │   │   │   │   └───wrapper
+│   │   │   │   ├───lib_support
+│   │   │   │   │   └───src
+│   │   │   │   │       └───main
+│   │   │   │   │           └───java
+│   │   │   │   │               └───org
+│   │   │   │   │                   └───tensorflow
+│   │   │   │   │                       └───lite
+│   │   │   │   │                           └───examples
+│   │   │   │   │                               └───classification
+│   │   │   │   │                                   └───tflite
+│   │   │   │   ├───lib_task_api
+│   │   │   │   │   └───src
+│   │   │   │   │       └───main
+│   │   │   │   │           └───java
+│   │   │   │   │               └───org
+│   │   │   │   │                   └───tensorflow
+│   │   │   │   │                       └───lite
+│   │   │   │   │                           └───examples
+│   │   │   │   │                               └───classification
+│   │   │   │   │                                   └───tflite
+│   │   │   │   └───models
+│   │   │   │       └───src
+│   │   │   │           └───main
+│   │   │   │               └───assets
+│   │   │   └───ios
+│   │   │       ├───Midas
+│   │   │       │   ├───Assets.xcassets
+│   │   │       │   │   └───AppIcon.appiconset
+│   │   │       │   ├───Camera Feed
+│   │   │       │   ├───Cells
+│   │   │       │   ├───Extensions
+│   │   │       │   ├───ModelDataHandler
+│   │   │       │   ├───Storyboards
+│   │   │       │   │   └───Base.lproj
+│   │   │       │   ├───ViewControllers
+│   │   │       │   └───Views
+│   │   │       ├───Midas.xcodeproj
+│   │   │       │   ├───project.xcworkspace
+│   │   │       │   │   ├───xcshareddata
+│   │   │       │   │   └───xcuserdata
+│   │   │       │   │       └───admin.xcuserdatad
+│   │   │       │   └───xcuserdata
+│   │   │       │       └───admin.xcuserdatad
+│   │   │       │           └───xcschemes
+│   │   │       └───RunScripts
+│   │   ├───output
+│   │   ├───ros
+│   │   │   ├───additions
+│   │   │   └───midas_cpp
+│   │   │       ├───launch
+│   │   │       ├───scripts
+│   │   │       └───src
+│   │   ├───tf
+│   │   │   ├───input
+│   │   │   └───output
+│   │   └───weights
+│   ├───stable-diffusion-stability-ai
+│   │   ├───.github
+│   │   │   ├───ISSUE_TEMPLATE
+│   │   │   └───workflows
+│   │   ├───configs
+│   │   ├───embeddings
+│   │   ├───extensions
+│   │   ├───extensions-builtin
+│   │   │   ├───canvas-zoom-and-pan
+│   │   │   │   ├───javascript
+│   │   │   │   └───scripts
+│   │   │   ├───extra-options-section
+│   │   │   │   └───scripts
+│   │   │   ├───hypertile
+│   │   │   │   └───scripts
+│   │   │   ├───LDSR
+│   │   │   │   └───scripts
+│   │   │   ├───Lora
+│   │   │   │   └───scripts
+│   │   │   ├───mobile
+│   │   │   │   └───javascript
+│   │   │   ├───postprocessing-for-training
+│   │   │   │   └───scripts
+│   │   │   ├───prompt-bracket-checker
+│   │   │   │   └───javascript
+│   │   │   ├───ScuNET
+│   │   │   │   └───scripts
+│   │   │   ├───soft-inpainting
+│   │   │   │   └───scripts
+│   │   │   └───SwinIR
+│   │   │       └───scripts
+│   │   ├───html
+│   │   ├───javascript
+│   │   ├───ldm
+│   │   │   ├───midas
+│   │   │   │   ├───.git
+│   │   │   │   │   ├───hooks
+│   │   │   │   │   ├───info
+│   │   │   │   │   ├───logs
+│   │   │   │   │   │   └───refs
+│   │   │   │   │   │       ├───heads
+│   │   │   │   │   │       └───remotes
+│   │   │   │   │   │           └───origin
+│   │   │   │   │   ├───objects
+│   │   │   │   │   │   ├───info
+│   │   │   │   │   │   └───pack
+│   │   │   │   │   └───refs
+│   │   │   │   │       ├───heads
+│   │   │   │   │       ├───remotes
+│   │   │   │   │       │   └───origin
+│   │   │   │   │       └───tags
+│   │   │   │   ├───figures
+│   │   │   │   ├───input
+│   │   │   │   ├───midas
+│   │   │   │   │   └───backbones
+│   │   │   │   ├───mobile
+│   │   │   │   │   ├───android
+│   │   │   │   │   │   ├───app
+│   │   │   │   │   │   │   └───src
+│   │   │   │   │   │   │       ├───androidTest
+│   │   │   │   │   │   │       │   ├───assets
+│   │   │   │   │   │   │       │   └───java
+│   │   │   │   │   │   │       │       └───org
+│   │   │   │   │   │   │       │           └───tensorflow
+│   │   │   │   │   │   │       │               └───lite
+│   │   │   │   │   │   │       │                   └───examples
+│   │   │   │   │   │   │       │                       └───classification
+│   │   │   │   │   │   │       └───main
+│   │   │   │   │   │   │           ├───java
+│   │   │   │   │   │   │           │   └───org
+│   │   │   │   │   │   │           │       └───tensorflow
+│   │   │   │   │   │   │           │           └───lite
+│   │   │   │   │   │   │           │               └───examples
+│   │   │   │   │   │   │           │                   └───classification
+│   │   │   │   │   │   │           │                       ├───customview
+│   │   │   │   │   │   │           │                       └───env
+│   │   │   │   │   │   │           └───res
+│   │   │   │   │   │   │               ├───drawable
+│   │   │   │   │   │   │               ├───drawable-hdpi
+│   │   │   │   │   │   │               ├───drawable-mdpi
+│   │   │   │   │   │   │               ├───drawable-v24
+│   │   │   │   │   │   │               ├───drawable-xxhdpi
+│   │   │   │   │   │   │               ├───layout
+│   │   │   │   │   │   │               ├───mipmap-anydpi-v26
+│   │   │   │   │   │   │               ├───mipmap-hdpi
+│   │   │   │   │   │   │               ├───mipmap-mdpi
+│   │   │   │   │   │   │               ├───mipmap-xhdpi
+│   │   │   │   │   │   │               ├───mipmap-xxhdpi
+│   │   │   │   │   │   │               ├───mipmap-xxxhdpi
+│   │   │   │   │   │   │               └───values
+│   │   │   │   │   │   ├───gradle
+│   │   │   │   │   │   │   └───wrapper
+│   │   │   │   │   │   ├───lib_support
+│   │   │   │   │   │   │   └───src
+│   │   │   │   │   │   │       └───main
+│   │   │   │   │   │   │           └───java
+│   │   │   │   │   │   │               └───org
+│   │   │   │   │   │   │                   └───tensorflow
+│   │   │   │   │   │   │                       └───lite
+│   │   │   │   │   │   │                           └───examples
+│   │   │   │   │   │   │                               └───classification
+│   │   │   │   │   │   │                                   └───tflite
+│   │   │   │   │   │   ├───lib_task_api
+│   │   │   │   │   │   │   └───src
+│   │   │   │   │   │   │       └───main
+│   │   │   │   │   │   │           └───java
+│   │   │   │   │   │   │               └───org
+│   │   │   │   │   │   │                   └───tensorflow
+│   │   │   │   │   │   │                       └───lite
+│   │   │   │   │   │   │                           └───examples
+│   │   │   │   │   │   │                               └───classification
+│   │   │   │   │   │   │                                   └───tflite
+│   │   │   │   │   │   └───models
+│   │   │   │   │   │       └───src
+│   │   │   │   │   │           └───main
+│   │   │   │   │   │               └───assets
+│   │   │   │   │   └───ios
+│   │   │   │   │       ├───Midas
+│   │   │   │   │       │   ├───Assets.xcassets
+│   │   │   │   │       │   │   └───AppIcon.appiconset
+│   │   │   │   │       │   ├───Camera Feed
+│   │   │   │   │       │   ├───Cells
+│   │   │   │   │       │   ├───Extensions
+│   │   │   │   │       │   ├───ModelDataHandler
+│   │   │   │   │       │   ├───Storyboards
+│   │   │   │   │       │   │   └───Base.lproj
+│   │   │   │   │       │   ├───ViewControllers
+│   │   │   │   │       │   └───Views
+│   │   │   │   │       ├───Midas.xcodeproj
+│   │   │   │   │       │   ├───project.xcworkspace
+│   │   │   │   │       │   │   ├───xcshareddata
+│   │   │   │   │       │   │   └───xcuserdata
+│   │   │   │   │       │   │       └───admin.xcuserdatad
+│   │   │   │   │       │   └───xcuserdata
+│   │   │   │   │       │       └───admin.xcuserdatad
+│   │   │   │   │       │           └───xcschemes
+│   │   │   │   │       └───RunScripts
+│   │   │   │   ├───output
+│   │   │   │   ├───ros
+│   │   │   │   │   ├───additions
+│   │   │   │   │   └───midas_cpp
+│   │   │   │   │       ├───launch
+│   │   │   │   │       ├───scripts
+│   │   │   │   │       └───src
+│   │   │   │   ├───tf
+│   │   │   │   │   ├───input
+│   │   │   │   │   └───output
+│   │   │   │   └───weights
+│   │   │   └───modules
+│   │   │       └───midas
+│   │   │           ├───.git
+│   │   │           │   ├───hooks
+│   │   │           │   ├───info
+│   │   │           │   ├───logs
+│   │   │           │   │   └───refs
+│   │   │           │   │       ├───heads
+│   │   │           │   │       └───remotes
+│   │   │           │   │           └───origin
+│   │   │           │   ├───objects
+│   │   │           │   │   ├───info
+│   │   │           │   │   └───pack
+│   │   │           │   └───refs
+│   │   │           │       ├───heads
+│   │   │           │       ├───remotes
+│   │   │           │       │   └───origin
+│   │   │           │       └───tags
+│   │   │           ├───figures
+│   │   │           ├───input
+│   │   │           ├───midas
+│   │   │           │   └───backbones
+│   │   │           ├───mobile
+│   │   │           │   ├───android
+│   │   │           │   │   ├───app
+│   │   │           │   │   │   └───src
+│   │   │           │   │   │       ├───androidTest
+│   │   │           │   │   │       │   ├───assets
+│   │   │           │   │   │       │   └───java
+│   │   │           │   │   │       │       └───org
+│   │   │           │   │   │       │           └───tensorflow
+│   │   │           │   │   │       │               └───lite
+│   │   │           │   │   │       │                   └───examples
+│   │   │           │   │   │       │                       └───classification
+│   │   │           │   │   │       └───main
+│   │   │           │   │   │           ├───java
+│   │   │           │   │   │           │   └───org
+│   │   │           │   │   │           │       └───tensorflow
+│   │   │           │   │   │           │           └───lite
+│   │   │           │   │   │           │               └───examples
+│   │   │           │   │   │           │                   └───classification
+│   │   │           │   │   │           │                       ├───customview
+│   │   │           │   │   │           │                       └───env
+│   │   │           │   │   │           └───res
+│   │   │           │   │   │               ├───drawable
+│   │   │           │   │   │               ├───drawable-hdpi
+│   │   │           │   │   │               ├───drawable-mdpi
+│   │   │           │   │   │               ├───drawable-v24
+│   │   │           │   │   │               ├───drawable-xxhdpi
+│   │   │           │   │   │               ├───layout
+│   │   │           │   │   │               ├───mipmap-anydpi-v26
+│   │   │           │   │   │               ├───mipmap-hdpi
+│   │   │           │   │   │               ├───mipmap-mdpi
+│   │   │           │   │   │               ├───mipmap-xhdpi
+│   │   │           │   │   │               ├───mipmap-xxhdpi
+│   │   │           │   │   │               ├───mipmap-xxxhdpi
+│   │   │           │   │   │               └───values
+│   │   │           │   │   ├───gradle
+│   │   │           │   │   │   └───wrapper
+│   │   │           │   │   ├───lib_support
+│   │   │           │   │   │   └───src
+│   │   │           │   │   │       └───main
+│   │   │           │   │   │           └───java
+│   │   │           │   │   │               └───org
+│   │   │           │   │   │                   └───tensorflow
+│   │   │           │   │   │                       └───lite
+│   │   │           │   │   │                           └───examples
+│   │   │           │   │   │                               └───classification
+│   │   │           │   │   │                                   └───tflite
+│   │   │           │   │   ├───lib_task_api
+│   │   │           │   │   │   └───src
+│   │   │           │   │   │       └───main
+│   │   │           │   │   │           └───java
+│   │   │           │   │   │               └───org
+│   │   │           │   │   │                   └───tensorflow
+│   │   │           │   │   │                       └───lite
+│   │   │           │   │   │                           └───examples
+│   │   │           │   │   │                               └───classification
+│   │   │           │   │   │                                   └───tflite
+│   │   │           │   │   └───models
+│   │   │           │   │       └───src
+│   │   │           │   │           └───main
+│   │   │           │   │               └───assets
+│   │   │           │   └───ios
+│   │   │           │       ├───Midas
+│   │   │           │       │   ├───Assets.xcassets
+│   │   │           │       │   │   └───AppIcon.appiconset
+│   │   │           │       │   ├───Camera Feed
+│   │   │           │       │   ├───Cells
+│   │   │           │       │   ├───Extensions
+│   │   │           │       │   ├───ModelDataHandler
+│   │   │           │       │   ├───Storyboards
+│   │   │           │       │   │   └───Base.lproj
+│   │   │           │       │   ├───ViewControllers
+│   │   │           │       │   └───Views
+│   │   │           │       ├───Midas.xcodeproj
+│   │   │           │       │   ├───project.xcworkspace
+│   │   │           │       │   │   ├───xcshareddata
+│   │   │           │       │   │   └───xcuserdata
+│   │   │           │       │   │       └───admin.xcuserdatad
+│   │   │           │       │   └───xcuserdata
+│   │   │           │       │       └───admin.xcuserdatad
+│   │   │           │       │           └───xcschemes
+│   │   │           │       └───RunScripts
+│   │   │           ├───output
+│   │   │           ├───ros
+│   │   │           │   ├───additions
+│   │   │           │   └───midas_cpp
+│   │   │           │       ├───launch
+│   │   │           │       ├───scripts
+│   │   │           │       └───src
+│   │   │           ├───tf
+│   │   │           │   ├───input
+│   │   │           │   └───output
+│   │   │           └───weights
+│   │   ├───localizations
+│   │   ├───MiDaS
+│   │   │   ├───figures
+│   │   │   ├───input
+│   │   │   ├───midas
+│   │   │   │   ├───backbones
+│   │   │   │   └───midas
+│   │   │   │       └───backbones
+│   │   │   ├───mobile
+│   │   │   │   ├───android
+│   │   │   │   │   ├───app
+│   │   │   │   │   │   └───src
+│   │   │   │   │   │       ├───androidTest
+│   │   │   │   │   │       │   ├───assets
+│   │   │   │   │   │       │   └───java
+│   │   │   │   │   │       │       └───org
+│   │   │   │   │   │       │           └───tensorflow
+│   │   │   │   │   │       │               └───lite
+│   │   │   │   │   │       │                   └───examples
+│   │   │   │   │   │       │                       └───classification
+│   │   │   │   │   │       └───main
+│   │   │   │   │   │           ├───java
+│   │   │   │   │   │           │   └───org
+│   │   │   │   │   │           │       └───tensorflow
+│   │   │   │   │   │           │           └───lite
+│   │   │   │   │   │           │               └───examples
+│   │   │   │   │   │           │                   └───classification
+│   │   │   │   │   │           │                       ├───customview
+│   │   │   │   │   │           │                       └───env
+│   │   │   │   │   │           └───res
+│   │   │   │   │   │               ├───drawable
+│   │   │   │   │   │               ├───drawable-hdpi
+│   │   │   │   │   │               ├───drawable-mdpi
+│   │   │   │   │   │               ├───drawable-v24
+│   │   │   │   │   │               ├───drawable-xxhdpi
+│   │   │   │   │   │               ├───layout
+│   │   │   │   │   │               ├───mipmap-anydpi-v26
+│   │   │   │   │   │               ├───mipmap-hdpi
+│   │   │   │   │   │               ├───mipmap-mdpi
+│   │   │   │   │   │               ├───mipmap-xhdpi
+│   │   │   │   │   │               ├───mipmap-xxhdpi
+│   │   │   │   │   │               ├───mipmap-xxxhdpi
+│   │   │   │   │   │               └───values
+│   │   │   │   │   ├───gradle
+│   │   │   │   │   │   └───wrapper
+│   │   │   │   │   ├───lib_support
+│   │   │   │   │   │   └───src
+│   │   │   │   │   │       └───main
+│   │   │   │   │   │           └───java
+│   │   │   │   │   │               └───org
+│   │   │   │   │   │                   └───tensorflow
+│   │   │   │   │   │                       └───lite
+│   │   │   │   │   │                           └───examples
+│   │   │   │   │   │                               └───classification
+│   │   │   │   │   │                                   └───tflite
+│   │   │   │   │   ├───lib_task_api
+│   │   │   │   │   │   └───src
+│   │   │   │   │   │       └───main
+│   │   │   │   │   │           └───java
+│   │   │   │   │   │               └───org
+│   │   │   │   │   │                   └───tensorflow
+│   │   │   │   │   │                       └───lite
+│   │   │   │   │   │                           └───examples
+│   │   │   │   │   │                               └───classification
+│   │   │   │   │   │                                   └───tflite
+│   │   │   │   │   └───models
+│   │   │   │   │       └───src
+│   │   │   │   │           └───main
+│   │   │   │   │               └───assets
+│   │   │   │   └───ios
+│   │   │   │       ├───Midas
+│   │   │   │       │   ├───Assets.xcassets
+│   │   │   │       │   │   └───AppIcon.appiconset
+│   │   │   │       │   ├───Camera Feed
+│   │   │   │       │   ├───Cells
+│   │   │   │       │   ├───Extensions
+│   │   │   │       │   ├───ModelDataHandler
+│   │   │   │       │   ├───Storyboards
+│   │   │   │       │   │   └───Base.lproj
+│   │   │   │       │   ├───ViewControllers
+│   │   │   │       │   └───Views
+│   │   │   │       ├───Midas.xcodeproj
+│   │   │   │       │   ├───project.xcworkspace
+│   │   │   │       │   │   ├───xcshareddata
+│   │   │   │       │   │   └───xcuserdata
+│   │   │   │       │   │       └───admin.xcuserdatad
+│   │   │   │       │   └───xcuserdata
+│   │   │   │       │       └───admin.xcuserdatad
+│   │   │   │       │           └───xcschemes
+│   │   │   │       └───RunScripts
+│   │   │   ├───output
+│   │   │   ├───ros
+│   │   │   │   ├───additions
+│   │   │   │   └───midas_cpp
+│   │   │   │       ├───launch
+│   │   │   │       ├───scripts
+│   │   │   │       └───src
+│   │   │   ├───tf
+│   │   │   │   ├───input
+│   │   │   │   └───output
+│   │   │   └───weights
+│   │   ├───models
+│   │   │   ├───deepbooru
+│   │   │   ├───karlo
+│   │   │   ├───Stable-diffusion
+│   │   │   ├───VAE
+│   │   │   └───VAE-approx
+│   │   ├───modules
+│   │   │   ├───api
+│   │   │   ├───hypernetworks
+│   │   │   ├───models
+│   │   │   │   ├───diffusion
+│   │   │   │   │   └───uni_pc
+│   │   │   │   └───sd3
+│   │   │   ├───processing_scripts
+│   │   │   └───textual_inversion
+│   │   ├───scripts
+│   │   ├───test
+│   │   │   ├───test_files
+│   │   │   └───test_outputs
+│   │   └───textual_inversion_templates
+│   ├───stable-diffusion-webui-assets
+│   │   ├───css
+│   │   └───fonts
+│   │       └───sourcesanspro
+│   └───taming-transformers-rom1504
+│       ├───taming
+│       │   ├───data
+│       │   ├───models
+│       │   └───modules
+│       │       ├───diffusionmodules
+│       │       ├───discriminator
+│       │       ├───losses
+│       │       ├───misc
+│       │       ├───transformer
+│       │       └───vqvae
+│       └───taming_transformers_rom1504.egg-info
+├───scripts
+├───taming
+│   ├───data
+│   │   └───conditional_builder
+│   ├───models
+│   └───modules
+│       ├───diffusionmodules
+│       ├───discriminator
+│       ├───losses
+│       ├───misc
+│       ├───transformer
+│       └───vqvae
+│           └───__pycache__
+├───test
+│   ├───test_files
+│   └───test_outputs
+├───textual_inversion_templates
+├───tmp
+├───venv
+│   ├───Include
+│   ├───Lib
+│   │   └───site-packages
+│   │       ├───accelerate
+│   │       │   ├───commands
+│   │       │   │   ├───config
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───menu
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───test_utils
+│   │       │   │   ├───scripts
+│   │       │   │   │   ├───external_deps
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───utils
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───accelerate-0.21.0.dist-info
+│   │       ├───aenum
+│   │       │   ├───doc
+│   │       │   └───__pycache__
+│   │       ├───aenum-3.1.16.dist-info
+│   │       ├───aiofiles
+│   │       │   ├───tempfile
+│   │       │   │   └───__pycache__
+│   │       │   ├───threadpool
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───aiofiles-23.2.1.dist-info
+│   │       │   └───licenses
+│   │       ├───aiohappyeyeballs
+│   │       │   └───__pycache__
+│   │       ├───aiohappyeyeballs-2.6.1.dist-info
+│   │       ├───aiohttp
+│   │       │   ├───.hash
+│   │       │   ├───_websocket
+│   │       │   │   ├───.hash
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───aiohttp-3.13.2.dist-info
+│   │       │   └───licenses
+│   │       │       └───vendor
+│   │       │           └───llhttp
+│   │       ├───aiosignal
+│   │       │   └───__pycache__
+│   │       ├───aiosignal-1.4.0.dist-info
+│   │       │   └───licenses
+│   │       ├───altair
+│   │       │   ├───expr
+│   │       │   │   └───__pycache__
+│   │       │   ├───jupyter
+│   │       │   │   ├───js
+│   │       │   │   └───__pycache__
+│   │       │   ├───typing
+│   │       │   │   └───__pycache__
+│   │       │   ├───utils
+│   │       │   │   └───__pycache__
+│   │       │   ├───vegalite
+│   │       │   │   ├───v5
+│   │       │   │   │   ├───schema
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───altair-5.5.0.dist-info
+│   │       │   └───licenses
+│   │       ├───antlr4
+│   │       │   ├───atn
+│   │       │   │   └───__pycache__
+│   │       │   ├───dfa
+│   │       │   │   └───__pycache__
+│   │       │   ├───error
+│   │       │   │   └───__pycache__
+│   │       │   ├───tree
+│   │       │   │   └───__pycache__
+│   │       │   ├───xpath
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───antlr4_python3_runtime-4.9.3.dist-info
+│   │       ├───anyio
+│   │       │   ├───abc
+│   │       │   │   └───__pycache__
+│   │       │   ├───streams
+│   │       │   │   └───__pycache__
+│   │       │   ├───_backends
+│   │       │   │   └───__pycache__
+│   │       │   ├───_core
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───anyio-3.7.1.dist-info
+│   │       ├───async_timeout
+│   │       │   └───__pycache__
+│   │       ├───async_timeout-5.0.1.dist-info
+│   │       ├───attr
+│   │       │   └───__pycache__
+│   │       ├───attrs
+│   │       │   └───__pycache__
+│   │       ├───attrs-25.4.0.dist-info
+│   │       │   └───licenses
+│   │       ├───blendmodes
+│   │       │   └───__pycache__
+│   │       ├───blendmodes-2022.dist-info
+│   │       ├───certifi
+│   │       │   └───__pycache__
+│   │       ├───certifi-2025.11.12.dist-info
+│   │       │   └───licenses
+│   │       ├───charset_normalizer
+│   │       │   ├───cli
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───charset_normalizer-3.4.4.dist-info
+│   │       │   └───licenses
+│   │       ├───cleanfid
+│   │       │   └───__pycache__
+│   │       ├───clean_fid-0.1.35.dist-info
+│   │       ├───click
+│   │       │   └───__pycache__
+│   │       ├───click-8.3.1.dist-info
+│   │       │   └───licenses
+│   │       ├───clip
+│   │       │   └───__pycache__
+│   │       ├───clip-1.0.dist-info
+│   │       │   └───licenses
+│   │       ├───colorama
+│   │       │   ├───tests
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───colorama-0.4.6.dist-info
+│   │       │   └───licenses
+│   │       ├───contourpy
+│   │       │   ├───util
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───contourpy-1.3.2.dist-info
+│   │       ├───cv2
+│   │       │   ├───aruco
+│   │       │   ├───barcode
+│   │       │   ├───cuda
+│   │       │   ├───data
+│   │       │   │   └───__pycache__
+│   │       │   ├───detail
+│   │       │   ├───dnn
+│   │       │   ├───Error
+│   │       │   ├───fisheye
+│   │       │   ├───flann
+│   │       │   ├───gapi
+│   │       │   │   ├───core
+│   │       │   │   │   ├───cpu
+│   │       │   │   │   ├───fluid
+│   │       │   │   │   └───ocl
+│   │       │   │   ├───ie
+│   │       │   │   │   └───detail
+│   │       │   │   ├───imgproc
+│   │       │   │   │   └───fluid
+│   │       │   │   ├───oak
+│   │       │   │   ├───onnx
+│   │       │   │   │   └───ep
+│   │       │   │   ├───ot
+│   │       │   │   │   └───cpu
+│   │       │   │   ├───ov
+│   │       │   │   ├───own
+│   │       │   │   │   └───detail
+│   │       │   │   ├───render
+│   │       │   │   │   └───ocv
+│   │       │   │   ├───streaming
+│   │       │   │   ├───video
+│   │       │   │   ├───wip
+│   │       │   │   │   ├───draw
+│   │       │   │   │   ├───gst
+│   │       │   │   │   └───onevpl
+│   │       │   │   └───__pycache__
+│   │       │   ├───ipp
+│   │       │   ├───mat_wrapper
+│   │       │   │   └───__pycache__
+│   │       │   ├───misc
+│   │       │   │   └───__pycache__
+│   │       │   ├───ml
+│   │       │   ├───ocl
+│   │       │   ├───ogl
+│   │       │   ├───parallel
+│   │       │   ├───samples
+│   │       │   ├───segmentation
+│   │       │   ├───typing
+│   │       │   │   └───__pycache__
+│   │       │   ├───utils
+│   │       │   │   ├───fs
+│   │       │   │   ├───nested
+│   │       │   │   └───__pycache__
+│   │       │   ├───videoio_registry
+│   │       │   └───__pycache__
+│   │       ├───cycler
+│   │       │   └───__pycache__
+│   │       ├───cycler-0.12.1.dist-info
+│   │       ├───dateutil
+│   │       │   ├───parser
+│   │       │   │   └───__pycache__
+│   │       │   ├───tz
+│   │       │   │   └───__pycache__
+│   │       │   ├───zoneinfo
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───deprecation-2.1.0.dist-info
+│   │       ├───diskcache
+│   │       │   └───__pycache__
+│   │       ├───diskcache-5.6.3.dist-info
+│   │       ├───einops
+│   │       │   ├───layers
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───einops-0.4.1.dist-info
+│   │       ├───exceptiongroup
+│   │       │   └───__pycache__
+│   │       ├───exceptiongroup-1.3.1.dist-info
+│   │       │   └───licenses
+│   │       ├───facexlib
+│   │       │   ├───alignment
+│   │       │   │   └───__pycache__
+│   │       │   ├───assessment
+│   │       │   │   └───__pycache__
+│   │       │   ├───detection
+│   │       │   │   └───__pycache__
+│   │       │   ├───headpose
+│   │       │   │   └───__pycache__
+│   │       │   ├───matting
+│   │       │   │   └───__pycache__
+│   │       │   ├───parsing
+│   │       │   │   └───__pycache__
+│   │       │   ├───recognition
+│   │       │   │   └───__pycache__
+│   │       │   ├───tracking
+│   │       │   │   └───__pycache__
+│   │       │   ├───utils
+│   │       │   │   └───__pycache__
+│   │       │   ├───visualization
+│   │       │   │   └───__pycache__
+│   │       │   ├───weights
+│   │       │   └───__pycache__
+│   │       ├───facexlib-0.3.0.dist-info
+│   │       ├───fastapi
+│   │       │   ├───dependencies
+│   │       │   │   └───__pycache__
+│   │       │   ├───middleware
+│   │       │   │   └───__pycache__
+│   │       │   ├───openapi
+│   │       │   │   └───__pycache__
+│   │       │   ├───security
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───fastapi-0.94.0.dist-info
+│   │       │   └───licenses
+│   │       ├───ffmpy
+│   │       │   └───__pycache__
+│   │       ├───ffmpy-1.0.0.dist-info
+│   │       ├───filelock
+│   │       │   └───__pycache__
+│   │       ├───filelock-3.20.1.dist-info
+│   │       │   └───licenses
+│   │       ├───filterpy
+│   │       │   ├───common
+│   │       │   │   └───__pycache__
+│   │       │   ├───discrete_bayes
+│   │       │   │   └───__pycache__
+│   │       │   ├───examples
+│   │       │   │   └───__pycache__
+│   │       │   ├───gh
+│   │       │   │   └───__pycache__
+│   │       │   ├───hinfinity
+│   │       │   │   └───__pycache__
+│   │       │   ├───kalman
+│   │       │   │   └───__pycache__
+│   │       │   ├───leastsq
+│   │       │   │   └───__pycache__
+│   │       │   ├───memory
+│   │       │   │   └───__pycache__
+│   │       │   ├───monte_carlo
+│   │       │   │   └───__pycache__
+│   │       │   ├───stats
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───filterpy-1.4.5.dist-info
+│   │       │   └───licenses
+│   │       ├───fontTools
+│   │       │   ├───cffLib
+│   │       │   │   └───__pycache__
+│   │       │   ├───colorLib
+│   │       │   │   └───__pycache__
+│   │       │   ├───config
+│   │       │   │   └───__pycache__
+│   │       │   ├───cu2qu
+│   │       │   │   └───__pycache__
+│   │       │   ├───designspaceLib
+│   │       │   │   └───__pycache__
+│   │       │   ├───encodings
+│   │       │   │   └───__pycache__
+│   │       │   ├───feaLib
+│   │       │   │   └───__pycache__
+│   │       │   ├───merge
+│   │       │   │   └───__pycache__
+│   │       │   ├───misc
+│   │       │   │   ├───filesystem
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───plistlib
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───mtiLib
+│   │       │   │   └───__pycache__
+│   │       │   ├───otlLib
+│   │       │   │   ├───optimize
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───pens
+│   │       │   │   └───__pycache__
+│   │       │   ├───qu2cu
+│   │       │   │   └───__pycache__
+│   │       │   ├───subset
+│   │       │   │   └───__pycache__
+│   │       │   ├───svgLib
+│   │       │   │   ├───path
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───t1Lib
+│   │       │   │   └───__pycache__
+│   │       │   ├───ttLib
+│   │       │   │   ├───tables
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───ufoLib
+│   │       │   │   └───__pycache__
+│   │       │   ├───unicodedata
+│   │       │   │   └───__pycache__
+│   │       │   ├───varLib
+│   │       │   │   ├───avar
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───instancer
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───voltLib
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───fonttools-4.61.1.dist-info
+│   │       │   └───licenses
+│   │       ├───frozenlist
+│   │       │   └───__pycache__
+│   │       ├───frozenlist-1.8.0.dist-info
+│   │       │   └───licenses
+│   │       ├───fsspec
+│   │       │   ├───implementations
+│   │       │   │   └───__pycache__
+│   │       │   ├───tests
+│   │       │   │   └───abstract
+│   │       │   │       └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───fsspec-2025.12.0.dist-info
+│   │       │   └───licenses
+│   │       ├───ftfy
+│   │       │   ├───bad_codecs
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───ftfy-6.3.1.dist-info
+│   │       │   └───licenses
+│   │       ├───functorch
+│   │       │   ├───compile
+│   │       │   │   └───__pycache__
+│   │       │   ├───dim
+│   │       │   │   └───__pycache__
+│   │       │   ├───einops
+│   │       │   │   └───__pycache__
+│   │       │   ├───experimental
+│   │       │   │   └───__pycache__
+│   │       │   ├───_src
+│   │       │   │   ├───aot_autograd
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───eager_transforms
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───make_functional
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───vmap
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───git
+│   │       │   ├───index
+│   │       │   │   └───__pycache__
+│   │       │   ├───objects
+│   │       │   │   ├───submodule
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───refs
+│   │       │   │   └───__pycache__
+│   │       │   ├───repo
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───gitdb
+│   │       │   ├───db
+│   │       │   │   └───__pycache__
+│   │       │   ├───test
+│   │       │   │   └───__pycache__
+│   │       │   ├───utils
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───gitdb-4.0.12.dist-info
+│   │       ├───GitPython-3.1.32.dist-info
+│   │       ├───google
+│   │       │   └───protobuf
+│   │       │       ├───compiler
+│   │       │       │   └───__pycache__
+│   │       │       ├───internal
+│   │       │       │   └───__pycache__
+│   │       │       ├───pyext
+│   │       │       │   └───__pycache__
+│   │       │       ├───util
+│   │       │       │   └───__pycache__
+│   │       │       └───__pycache__
+│   │       ├───gradio
+│   │       │   ├───components
+│   │       │   │   └───__pycache__
+│   │       │   ├───templates
+│   │       │   │   ├───cdn
+│   │       │   │   │   ├───assets
+│   │       │   │   │   └───static
+│   │       │   │   │       └───img
+│   │       │   │   └───frontend
+│   │       │   │       ├───assets
+│   │       │   │       └───static
+│   │       │   │           └───img
+│   │       │   ├───test_data
+│   │       │   │   ├───flagged_no_log
+│   │       │   │   ├───flagged_with_log
+│   │       │   │   └───__pycache__
+│   │       │   ├───themes
+│   │       │   │   ├───utils
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───gradio-3.41.2.dist-info
+│   │       │   └───licenses
+│   │       ├───gradio_client
+│   │       │   ├───cli
+│   │       │   │   └───__pycache__
+│   │       │   ├───templates
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───gradio_client-0.5.0.dist-info
+│   │       ├───h11
+│   │       │   ├───tests
+│   │       │   │   ├───data
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───h11-0.12.0.dist-info
+│   │       ├───hf_xet
+│   │       │   └───__pycache__
+│   │       ├───hf_xet-1.2.0.dist-info
+│   │       │   └───licenses
+│   │       ├───httpcore
+│   │       │   ├───backends
+│   │       │   │   └───__pycache__
+│   │       │   ├───_async
+│   │       │   │   └───__pycache__
+│   │       │   ├───_sync
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───httpcore-0.15.0.dist-info
+│   │       ├───httpx
+│   │       │   ├───_transports
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───httpx-0.24.1.dist-info
+│   │       │   └───licenses
+│   │       ├───huggingface_hub
+│   │       │   ├───cli
+│   │       │   │   └───__pycache__
+│   │       │   ├───commands
+│   │       │   │   └───__pycache__
+│   │       │   ├───inference
+│   │       │   │   ├───_generated
+│   │       │   │   │   ├───types
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_mcp
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_providers
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───serialization
+│   │       │   │   └───__pycache__
+│   │       │   ├───templates
+│   │       │   ├───utils
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───huggingface_hub-0.36.0.dist-info
+│   │       ├───idna
+│   │       │   └───__pycache__
+│   │       ├───idna-3.11.dist-info
+│   │       │   └───licenses
+│   │       ├───imageio
+│   │       │   ├───config
+│   │       │   │   └───__pycache__
+│   │       │   ├───core
+│   │       │   │   └───__pycache__
+│   │       │   ├───plugins
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───imageio-2.37.2.dist-info
+│   │       │   └───licenses
+│   │       ├───importlib_resources
+│   │       │   ├───compat
+│   │       │   │   └───__pycache__
+│   │       │   ├───future
+│   │       │   │   └───__pycache__
+│   │       │   ├───tests
+│   │       │   │   ├───compat
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───importlib_resources-6.5.2.dist-info
+│   │       ├───inflection
+│   │       │   └───__pycache__
+│   │       ├───inflection-0.5.1.dist-info
+│   │       ├───jinja2
+│   │       │   └───__pycache__
+│   │       ├───jinja2-3.1.6.dist-info
+│   │       │   └───licenses
+│   │       ├───jsonmerge
+│   │       │   └───__pycache__
+│   │       ├───jsonmerge-1.8.0.dist-info
+│   │       │   └───licenses
+│   │       ├───jsonschema
+│   │       │   ├───benchmarks
+│   │       │   │   ├───issue232
+│   │       │   │   └───__pycache__
+│   │       │   ├───tests
+│   │       │   │   ├───typing
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───jsonschema-4.25.1.dist-info
+│   │       │   └───licenses
+│   │       ├───jsonschema_specifications
+│   │       │   ├───schemas
+│   │       │   │   ├───draft201909
+│   │       │   │   │   └───vocabularies
+│   │       │   │   ├───draft202012
+│   │       │   │   │   └───vocabularies
+│   │       │   │   ├───draft3
+│   │       │   │   ├───draft4
+│   │       │   │   ├───draft6
+│   │       │   │   └───draft7
+│   │       │   ├───tests
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───jsonschema_specifications-2025.9.1.dist-info
+│   │       │   └───licenses
+│   │       ├───kiwisolver
+│   │       │   └───__pycache__
+│   │       ├───kiwisolver-1.4.9.dist-info
+│   │       │   └───licenses
+│   │       ├───kornia
+│   │       │   ├───augmentation
+│   │       │   │   ├───container
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───random_generator
+│   │       │   │   │   ├───_2d
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───_3d
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───utils
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_2d
+│   │       │   │   │   ├───geometric
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───intensity
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───mix
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_3d
+│   │       │   │   │   ├───geometric
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───intensity
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───color
+│   │       │   │   └───__pycache__
+│   │       │   ├───contrib
+│   │       │   │   └───__pycache__
+│   │       │   ├───core
+│   │       │   │   └───__pycache__
+│   │       │   ├───enhance
+│   │       │   │   └───__pycache__
+│   │       │   ├───feature
+│   │       │   │   ├───adalam
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───loftr
+│   │       │   │   │   ├───backbone
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───loftr_module
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───utils
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───sold2
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───filters
+│   │       │   │   └───__pycache__
+│   │       │   ├───geometry
+│   │       │   │   ├───calibration
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───camera
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───epipolar
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───subpix
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───transform
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───grad_estimator
+│   │       │   │   └───__pycache__
+│   │       │   ├───io
+│   │       │   │   └───__pycache__
+│   │       │   ├───losses
+│   │       │   │   └───__pycache__
+│   │       │   ├───metrics
+│   │       │   │   └───__pycache__
+│   │       │   ├───morphology
+│   │       │   │   └───__pycache__
+│   │       │   ├───testing
+│   │       │   │   └───__pycache__
+│   │       │   ├───tracking
+│   │       │   │   └───__pycache__
+│   │       │   ├───utils
+│   │       │   │   └───__pycache__
+│   │       │   ├───x
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───kornia-0.6.7.dist-info
+│   │       ├───lark
+│   │       │   ├───grammars
+│   │       │   ├───parsers
+│   │       │   │   └───__pycache__
+│   │       │   ├───tools
+│   │       │   │   └───__pycache__
+│   │       │   ├───__pycache__
+│   │       │   └───__pyinstaller
+│   │       │       └───__pycache__
+│   │       ├───lark-1.1.2.dist-info
+│   │       ├───lazy_loader
+│   │       │   ├───tests
+│   │       │   │   ├───fake_pkg
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───lazy_loader-0.4.dist-info
+│   │       ├───lightning_fabric
+│   │       │   ├───accelerators
+│   │       │   │   └───__pycache__
+│   │       │   ├───loggers
+│   │       │   │   └───__pycache__
+│   │       │   ├───plugins
+│   │       │   │   ├───collectives
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───environments
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───io
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───precision
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───strategies
+│   │       │   │   ├───launchers
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───utilities
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───lightning_utilities
+│   │       │   ├───cli
+│   │       │   │   └───__pycache__
+│   │       │   ├───core
+│   │       │   │   └───__pycache__
+│   │       │   ├───docs
+│   │       │   │   └───__pycache__
+│   │       │   ├───install
+│   │       │   │   └───__pycache__
+│   │       │   ├───test
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───lightning_utilities-0.15.2.dist-info
+│   │       │   └───licenses
+│   │       ├───llvmlite
+│   │       │   ├───binding
+│   │       │   │   └───__pycache__
+│   │       │   ├───ir
+│   │       │   │   └───__pycache__
+│   │       │   ├───tests
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───llvmlite-0.46.0.dist-info
+│   │       ├───llvmlite.libs
+│   │       ├───markupsafe
+│   │       │   └───__pycache__
+│   │       ├───MarkupSafe-2.1.5.dist-info
+│   │       ├───matplotlib
+│   │       │   ├───axes
+│   │       │   │   └───__pycache__
+│   │       │   ├───backends
+│   │       │   │   ├───qt_editor
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───web_backend
+│   │       │   │   │   ├───css
+│   │       │   │   │   └───js
+│   │       │   │   └───__pycache__
+│   │       │   ├───mpl-data
+│   │       │   │   ├───fonts
+│   │       │   │   │   ├───afm
+│   │       │   │   │   ├───pdfcorefonts
+│   │       │   │   │   └───ttf
+│   │       │   │   ├───images
+│   │       │   │   ├───plot_directive
+│   │       │   │   ├───sample_data
+│   │       │   │   │   └───axes_grid
+│   │       │   │   └───stylelib
+│   │       │   ├───projections
+│   │       │   │   └───__pycache__
+│   │       │   ├───sphinxext
+│   │       │   │   └───__pycache__
+│   │       │   ├───style
+│   │       │   │   └───__pycache__
+│   │       │   ├───testing
+│   │       │   │   ├───jpl_units
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───tests
+│   │       │   │   └───__pycache__
+│   │       │   ├───tri
+│   │       │   │   └───__pycache__
+│   │       │   ├───_api
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───matplotlib-3.10.8.dist-info
+│   │       ├───mpl_toolkits
+│   │       │   ├───axes_grid1
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───axisartist
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   └───mplot3d
+│   │       │       ├───tests
+│   │       │       │   └───__pycache__
+│   │       │       └───__pycache__
+│   │       ├───mpmath
+│   │       │   ├───calculus
+│   │       │   │   └───__pycache__
+│   │       │   ├───functions
+│   │       │   │   └───__pycache__
+│   │       │   ├───libmp
+│   │       │   │   └───__pycache__
+│   │       │   ├───matrices
+│   │       │   │   └───__pycache__
+│   │       │   ├───tests
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───mpmath-1.3.0.dist-info
+│   │       ├───multidict
+│   │       │   └───__pycache__
+│   │       ├───multidict-6.7.0.dist-info
+│   │       │   └───licenses
+│   │       ├───multipart
+│   │       │   └───__pycache__
+│   │       ├───narwhals
+│   │       │   ├───stable
+│   │       │   │   ├───v1
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───v2
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───testing
+│   │       │   │   ├───asserts
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───_arrow
+│   │       │   │   └───__pycache__
+│   │       │   ├───_compliant
+│   │       │   │   └───__pycache__
+│   │       │   ├───_dask
+│   │       │   │   └───__pycache__
+│   │       │   ├───_duckdb
+│   │       │   │   └───__pycache__
+│   │       │   ├───_ibis
+│   │       │   │   └───__pycache__
+│   │       │   ├───_interchange
+│   │       │   │   └───__pycache__
+│   │       │   ├───_pandas_like
+│   │       │   │   └───__pycache__
+│   │       │   ├───_polars
+│   │       │   │   └───__pycache__
+│   │       │   ├───_spark_like
+│   │       │   │   └───__pycache__
+│   │       │   ├───_sql
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───narwhals-2.14.0.dist-info
+│   │       │   └───licenses
+│   │       ├───networkx
+│   │       │   ├───algorithms
+│   │       │   │   ├───approximation
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───assortativity
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───bipartite
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───centrality
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───coloring
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───community
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───components
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───connectivity
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───flow
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───isomorphism
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───link_analysis
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───minors
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───operators
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───shortest_paths
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───traversal
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tree
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───classes
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───drawing
+│   │       │   │   ├───tests
+│   │       │   │   │   ├───baseline
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───generators
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───linalg
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───readwrite
+│   │       │   │   ├───json_graph
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───tests
+│   │       │   │   └───__pycache__
+│   │       │   ├───utils
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───networkx-3.4.2.dist-info
+│   │       ├───numba
+│   │       │   ├───cext
+│   │       │   │   └───__pycache__
+│   │       │   ├───cloudpickle
+│   │       │   │   └───__pycache__
+│   │       │   ├───core
+│   │       │   │   ├───annotations
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───datamodel
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───rewrites
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───runtime
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───typeconv
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───types
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───typing
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───unsafe
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───cpython
+│   │       │   │   ├───unsafe
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───cuda
+│   │       │   │   ├───cudadrv
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───kernels
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───simulator
+│   │       │   │   │   ├───cudadrv
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tests
+│   │       │   │   │   ├───cudadrv
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───cudapy
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───cudasim
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───data
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───doc_examples
+│   │       │   │   │   │   ├───ffi
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───nocuda
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───experimental
+│   │       │   │   ├───jitclass
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───misc
+│   │       │   │   ├───help
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───np
+│   │       │   │   ├───math
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───polynomial
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───random
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───ufunc
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───unsafe
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───parfors
+│   │       │   │   └───__pycache__
+│   │       │   ├───pycc
+│   │       │   │   └───__pycache__
+│   │       │   ├───scripts
+│   │       │   │   └───__pycache__
+│   │       │   ├───stencils
+│   │       │   │   └───__pycache__
+│   │       │   ├───testing
+│   │       │   │   └───__pycache__
+│   │       │   ├───tests
+│   │       │   │   ├───doc_examples
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───gdb
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───npyufunc
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───pycc_distutils_usecase
+│   │       │   │   │   ├───nested
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───typed
+│   │       │   │   └───__pycache__
+│   │       │   ├───types
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───numba-0.63.1.dist-info
+│   │       ├───numpy
+│   │       │   ├───array_api
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───compat
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───core
+│   │       │   │   ├───include
+│   │       │   │   │   └───numpy
+│   │       │   │   │       └───random
+│   │       │   │   ├───lib
+│   │       │   │   │   └───npy-pkg-config
+│   │       │   │   ├───tests
+│   │       │   │   │   ├───data
+│   │       │   │   │   ├───examples
+│   │       │   │   │   │   ├───cython
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───limited_api
+│   │       │   │   │   │       └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───distutils
+│   │       │   │   ├───checks
+│   │       │   │   ├───command
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───fcompiler
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───mingw
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───doc
+│   │       │   │   └───__pycache__
+│   │       │   ├───f2py
+│   │       │   │   ├───src
+│   │       │   │   ├───tests
+│   │       │   │   │   ├───src
+│   │       │   │   │   │   ├───abstract_interface
+│   │       │   │   │   │   ├───array_from_pyobj
+│   │       │   │   │   │   ├───assumed_shape
+│   │       │   │   │   │   ├───block_docstring
+│   │       │   │   │   │   ├───callback
+│   │       │   │   │   │   ├───cli
+│   │       │   │   │   │   ├───common
+│   │       │   │   │   │   ├───crackfortran
+│   │       │   │   │   │   ├───f2cmap
+│   │       │   │   │   │   ├───isocintrin
+│   │       │   │   │   │   ├───kind
+│   │       │   │   │   │   ├───mixed
+│   │       │   │   │   │   ├───module_data
+│   │       │   │   │   │   ├───negative_bounds
+│   │       │   │   │   │   ├───parameter
+│   │       │   │   │   │   ├───quoted_character
+│   │       │   │   │   │   ├───regression
+│   │       │   │   │   │   ├───return_character
+│   │       │   │   │   │   ├───return_complex
+│   │       │   │   │   │   ├───return_integer
+│   │       │   │   │   │   ├───return_logical
+│   │       │   │   │   │   ├───return_real
+│   │       │   │   │   │   ├───size
+│   │       │   │   │   │   ├───string
+│   │       │   │   │   │   └───value_attrspec
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_backends
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───fft
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───lib
+│   │       │   │   ├───tests
+│   │       │   │   │   ├───data
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───linalg
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───ma
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───matrixlib
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───polynomial
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───random
+│   │       │   │   ├───lib
+│   │       │   │   ├───tests
+│   │       │   │   │   ├───data
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_examples
+│   │       │   │   │   ├───cffi
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───cython
+│   │       │   │   │   └───numba
+│   │       │   │   │       └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───testing
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_private
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───tests
+│   │       │   │   └───__pycache__
+│   │       │   ├───typing
+│   │       │   │   ├───tests
+│   │       │   │   │   ├───data
+│   │       │   │   │   │   ├───fail
+│   │       │   │   │   │   ├───misc
+│   │       │   │   │   │   ├───pass
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───reveal
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───_core
+│   │       │   │   └───__pycache__
+│   │       │   ├───_pyinstaller
+│   │       │   │   └───__pycache__
+│   │       │   ├───_typing
+│   │       │   │   └───__pycache__
+│   │       │   ├───_utils
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───numpy-1.26.2.dist-info
+│   │       ├───numpy.libs
+│   │       ├───omegaconf
+│   │       │   ├───grammar
+│   │       │   │   ├───gen
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───resolvers
+│   │       │   │   ├───oc
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───omegaconf-2.2.3.dist-info
+│   │       ├───opencv_python-4.11.0.86.dist-info
+│   │       ├───open_clip
+│   │       │   ├───model_configs
+│   │       │   └───__pycache__
+│   │       ├───open_clip_torch-2.20.0.dist-info
+│   │       ├───orjson
+│   │       │   └───__pycache__
+│   │       ├───orjson-3.11.5.dist-info
+│   │       │   └───licenses
+│   │       ├───packaging
+│   │       │   ├───licenses
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───packaging-25.0.dist-info
+│   │       │   └───licenses
+│   │       ├───pandas
+│   │       │   ├───api
+│   │       │   │   ├───extensions
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───indexers
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───interchange
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───types
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───typing
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───arrays
+│   │       │   │   └───__pycache__
+│   │       │   ├───compat
+│   │       │   │   ├───numpy
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───core
+│   │       │   │   ├───arrays
+│   │       │   │   │   ├───arrow
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───sparse
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───array_algos
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───computation
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───dtypes
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───groupby
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───indexers
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───indexes
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───interchange
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───internals
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───methods
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───ops
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───reshape
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───sparse
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───strings
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tools
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───util
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───window
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_numba
+│   │       │   │   │   ├───kernels
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───errors
+│   │       │   │   └───__pycache__
+│   │       │   ├───io
+│   │       │   │   ├───clipboard
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───excel
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───formats
+│   │       │   │   │   ├───templates
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───json
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───parsers
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───sas
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───plotting
+│   │       │   │   ├───_matplotlib
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───tests
+│   │       │   │   ├───api
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───apply
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───arithmetic
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───arrays
+│   │       │   │   │   ├───boolean
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───categorical
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───datetimes
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───floating
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───integer
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───interval
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───masked
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───numpy_
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───period
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───sparse
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───string_
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───timedeltas
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───base
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───computation
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───config
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───construction
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───copy_view
+│   │       │   │   │   ├───index
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───dtypes
+│   │       │   │   │   ├───cast
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───extension
+│   │       │   │   │   ├───array_with_attr
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───base
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───date
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───decimal
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───json
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───list
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───frame
+│   │       │   │   │   ├───constructors
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───indexing
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───methods
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───generic
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───groupby
+│   │       │   │   │   ├───aggregate
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───methods
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───transform
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───indexes
+│   │       │   │   │   ├───base_class
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───categorical
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───datetimelike_
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───datetimes
+│   │       │   │   │   │   ├───methods
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───interval
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───multi
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───numeric
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───object
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───period
+│   │       │   │   │   │   ├───methods
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───ranges
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───string
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───timedeltas
+│   │       │   │   │   │   ├───methods
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───indexing
+│   │       │   │   │   ├───interval
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───multiindex
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───interchange
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───internals
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───io
+│   │       │   │   │   ├───excel
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───formats
+│   │       │   │   │   │   ├───style
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───json
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───parser
+│   │       │   │   │   │   ├───common
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   ├───dtypes
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   ├───usecols
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───pytables
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───sas
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───xml
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───libs
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───plotting
+│   │       │   │   │   ├───frame
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───reductions
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───resample
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───reshape
+│   │       │   │   │   ├───concat
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───merge
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───scalar
+│   │       │   │   │   ├───interval
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───period
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───timedelta
+│   │       │   │   │   │   ├───methods
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───timestamp
+│   │       │   │   │   │   ├───methods
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───series
+│   │       │   │   │   ├───accessors
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───indexing
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───methods
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───strings
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tools
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tseries
+│   │       │   │   │   ├───frequencies
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───holiday
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───offsets
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tslibs
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───util
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───window
+│   │       │   │   │   ├───moments
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───tseries
+│   │       │   │   └───__pycache__
+│   │       │   ├───util
+│   │       │   │   ├───version
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───_config
+│   │       │   │   └───__pycache__
+│   │       │   ├───_libs
+│   │       │   │   ├───tslibs
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───window
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───_testing
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───pandas-2.3.3.dist-info
+│   │       ├───pandas.libs
+│   │       ├───piexif
+│   │       │   └───__pycache__
+│   │       ├───piexif-1.1.3.dist-info
+│   │       ├───PIL
+│   │       │   └───__pycache__
+│   │       ├───Pillow-9.5.0.dist-info
+│   │       ├───pillow_avif
+│   │       │   └───__pycache__
+│   │       ├───pillow_avif_plugin-1.4.3.dist-info
+│   │       ├───pip
+│   │       │   ├───_internal
+│   │       │   │   ├───cli
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───commands
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───distributions
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───index
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───locations
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───metadata
+│   │       │   │   │   ├───importlib
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───models
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───network
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───operations
+│   │       │   │   │   ├───build
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───install
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───req
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───resolution
+│   │       │   │   │   ├───legacy
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───resolvelib
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───utils
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───vcs
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───_vendor
+│   │       │   │   ├───cachecontrol
+│   │       │   │   │   ├───caches
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───certifi
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───dependency_groups
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───distlib
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───distro
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───idna
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───msgpack
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───packaging
+│   │       │   │   │   ├───licenses
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───pkg_resources
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───platformdirs
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───pygments
+│   │       │   │   │   ├───filters
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───formatters
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───lexers
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───styles
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───pyproject_hooks
+│   │       │   │   │   ├───_in_process
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───requests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───resolvelib
+│   │       │   │   │   ├───resolvers
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───rich
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tomli
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tomli_w
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───truststore
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───urllib3
+│   │       │   │   │   ├───contrib
+│   │       │   │   │   │   ├───_securetransport
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───packages
+│   │       │   │   │   │   ├───backports
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───util
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───pip-25.3.dist-info
+│   │       │   └───licenses
+│   │       │       └───src
+│   │       │           └───pip
+│   │       │               └───_vendor
+│   │       │                   ├───cachecontrol
+│   │       │                   ├───certifi
+│   │       │                   ├───dependency_groups
+│   │       │                   ├───distlib
+│   │       │                   ├───distro
+│   │       │                   ├───idna
+│   │       │                   ├───msgpack
+│   │       │                   ├───packaging
+│   │       │                   ├───pkg_resources
+│   │       │                   ├───platformdirs
+│   │       │                   ├───pygments
+│   │       │                   ├───pyproject_hooks
+│   │       │                   ├───requests
+│   │       │                   ├───resolvelib
+│   │       │                   ├───rich
+│   │       │                   ├───tomli
+│   │       │                   ├───tomli_w
+│   │       │                   ├───truststore
+│   │       │                   └───urllib3
+│   │       ├───pkg_resources
+│   │       │   ├───extern
+│   │       │   │   └───__pycache__
+│   │       │   ├───_vendor
+│   │       │   │   ├───backports
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───importlib_resources
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───jaraco
+│   │       │   │   │   ├───functools
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───text
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───more_itertools
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───packaging
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───platformdirs
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───propcache
+│   │       │   └───__pycache__
+│   │       ├───propcache-0.4.1.dist-info
+│   │       │   └───licenses
+│   │       ├───protobuf-3.20.0.dist-info
+│   │       ├───psutil
+│   │       │   ├───tests
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───psutil-5.9.5.dist-info
+│   │       ├───pydantic
+│   │       │   ├───v1
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───pydantic-1.10.26.dist-info
+│   │       │   └───licenses
+│   │       ├───pydevd_plugins
+│   │       │   ├───extensions
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───pydub
+│   │       │   └───__pycache__
+│   │       ├───pydub-0.25.1.dist-info
+│   │       ├───pyparsing
+│   │       │   ├───diagram
+│   │       │   │   └───__pycache__
+│   │       │   ├───tools
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───pyparsing-3.2.5.dist-info
+│   │       │   └───licenses
+│   │       ├───python_dateutil-2.9.0.post0.dist-info
+│   │       ├───python_multipart
+│   │       │   └───__pycache__
+│   │       ├───python_multipart-0.0.21.dist-info
+│   │       │   └───licenses
+│   │       ├───pytorch_lightning
+│   │       │   ├───accelerators
+│   │       │   │   └───__pycache__
+│   │       │   ├───callbacks
+│   │       │   │   ├───progress
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───core
+│   │       │   │   ├───mixins
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───demos
+│   │       │   │   └───__pycache__
+│   │       │   ├───lite
+│   │       │   │   └───__pycache__
+│   │       │   ├───loggers
+│   │       │   │   └───__pycache__
+│   │       │   ├───loops
+│   │       │   │   ├───batch
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───dataloader
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───epoch
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───optimization
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───overrides
+│   │       │   │   └───__pycache__
+│   │       │   ├───plugins
+│   │       │   │   ├───environments
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───io
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───precision
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───profiler
+│   │       │   │   └───__pycache__
+│   │       │   ├───profilers
+│   │       │   │   └───__pycache__
+│   │       │   ├───serve
+│   │       │   │   └───__pycache__
+│   │       │   ├───strategies
+│   │       │   │   ├───launchers
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───trainer
+│   │       │   │   ├───connectors
+│   │       │   │   │   ├───logger_connector
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───tuner
+│   │       │   │   └───__pycache__
+│   │       │   ├───utilities
+│   │       │   │   ├───migration
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───model_summary
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───_graveyard
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───pytorch_lightning-1.9.4.dist-info
+│   │       ├───pytz
+│   │       │   ├───zoneinfo
+│   │       │   │   ├───Africa
+│   │       │   │   ├───America
+│   │       │   │   │   ├───Argentina
+│   │       │   │   │   ├───Indiana
+│   │       │   │   │   ├───Kentucky
+│   │       │   │   │   └───North_Dakota
+│   │       │   │   ├───Antarctica
+│   │       │   │   ├───Arctic
+│   │       │   │   ├───Asia
+│   │       │   │   ├───Atlantic
+│   │       │   │   ├───Australia
+│   │       │   │   ├───Brazil
+│   │       │   │   ├───Canada
+│   │       │   │   ├───Chile
+│   │       │   │   ├───Etc
+│   │       │   │   ├───Europe
+│   │       │   │   ├───Indian
+│   │       │   │   ├───Mexico
+│   │       │   │   ├───Pacific
+│   │       │   │   └───US
+│   │       │   └───__pycache__
+│   │       ├───pytz-2025.2.dist-info
+│   │       ├───pywavelets-1.8.0.dist-info
+│   │       ├───pywt
+│   │       │   ├───data
+│   │       │   │   └───__pycache__
+│   │       │   ├───tests
+│   │       │   │   ├───data
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───_extensions
+│   │       │   └───__pycache__
+│   │       ├───pyyaml-6.0.3.dist-info
+│   │       │   └───licenses
+│   │       ├───referencing
+│   │       │   ├───tests
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───referencing-0.37.0.dist-info
+│   │       │   └───licenses
+│   │       ├───regex
+│   │       │   ├───tests
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───regex-2025.11.3.dist-info
+│   │       │   └───licenses
+│   │       ├───requests
+│   │       │   └───__pycache__
+│   │       ├───requests-2.32.5.dist-info
+│   │       │   └───licenses
+│   │       ├───resize_right
+│   │       │   └───__pycache__
+│   │       ├───resize_right-0.0.2.dist-info
+│   │       ├───rpds
+│   │       │   └───__pycache__
+│   │       ├───rpds_py-0.30.0.dist-info
+│   │       │   └───licenses
+│   │       ├───safetensors
+│   │       │   └───__pycache__
+│   │       ├───safetensors-0.4.2.dist-info
+│   │       ├───scikit_image-0.21.0.dist-info
+│   │       ├───scipy
+│   │       │   ├───cluster
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───constants
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───datasets
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───differentiate
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───fft
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_pocketfft
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───fftpack
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───integrate
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_ivp
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_rules
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───interpolate
+│   │       │   │   ├───tests
+│   │       │   │   │   ├───data
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───io
+│   │       │   │   ├───arff
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   ├───data
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───matlab
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   ├───data
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tests
+│   │       │   │   │   ├───data
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_fast_matrix_market
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_harwell_boeing
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───linalg
+│   │       │   │   ├───tests
+│   │       │   │   │   ├───data
+│   │       │   │   │   ├───_cython_examples
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───misc
+│   │       │   │   └───__pycache__
+│   │       │   ├───ndimage
+│   │       │   │   ├───tests
+│   │       │   │   │   ├───data
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───odr
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───optimize
+│   │       │   │   ├───cython_optimize
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tests
+│   │       │   │   │   ├───_cython_examples
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_highspy
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_lsq
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_shgo_lib
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_trlib
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_trustregion_constr
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───signal
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───windows
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───sparse
+│   │       │   │   ├───csgraph
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───linalg
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───_dsolve
+│   │       │   │   │   │   ├───tests
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───_eigen
+│   │       │   │   │   │   ├───arpack
+│   │       │   │   │   │   │   ├───tests
+│   │       │   │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   ├───lobpcg
+│   │       │   │   │   │   │   ├───tests
+│   │       │   │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   ├───tests
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───_isolve
+│   │       │   │   │   │   ├───tests
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───_propack
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tests
+│   │       │   │   │   ├───data
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───spatial
+│   │       │   │   ├───qhull_src
+│   │       │   │   ├───tests
+│   │       │   │   │   ├───data
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───transform
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───special
+│   │       │   │   ├───tests
+│   │       │   │   │   ├───data
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───_cython_examples
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───xsf
+│   │       │   │   │   └───cephes
+│   │       │   │   ├───_precompute
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───stats
+│   │       │   │   ├───tests
+│   │       │   │   │   ├───data
+│   │       │   │   │   │   ├───levy_stable
+│   │       │   │   │   │   ├───nist_anova
+│   │       │   │   │   │   ├───nist_linregress
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_levy_stable
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_rcont
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_unuran
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───_lib
+│   │       │   │   ├───array_api_compat
+│   │       │   │   │   ├───common
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───cupy
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───dask
+│   │       │   │   │   │   ├───array
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───numpy
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───torch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───array_api_extra
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───cobyqa
+│   │       │   │   │   ├───subsolvers
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───utils
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_uarray
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───scipy-1.15.3.dist-info
+│   │       ├───scipy.libs
+│   │       ├───semantic_version
+│   │       │   └───__pycache__
+│   │       ├───semantic_version-2.10.0.dist-info
+│   │       ├───sentencepiece
+│   │       │   ├───package_data
+│   │       │   └───__pycache__
+│   │       ├───sentencepiece-0.2.1.dist-info
+│   │       ├───setuptools
+│   │       │   ├───command
+│   │       │   │   └───__pycache__
+│   │       │   ├───compat
+│   │       │   │   └───__pycache__
+│   │       │   ├───config
+│   │       │   │   ├───_validate_pyproject
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───extern
+│   │       │   │   └───__pycache__
+│   │       │   ├───_distutils
+│   │       │   │   ├───command
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───compat
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───_vendor
+│   │       │   │   ├───backports
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───importlib_metadata
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───importlib_resources
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───jaraco
+│   │       │   │   │   ├───functools
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───text
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───more_itertools
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───packaging
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tomli
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───setuptools-69.5.1.dist-info
+│   │       ├───shellingham
+│   │       │   ├───posix
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───shellingham-1.5.4.dist-info
+│   │       ├───six-1.17.0.dist-info
+│   │       ├───skimage
+│   │       │   ├───color
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───data
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───draw
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───exposure
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───feature
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───filters
+│   │       │   │   ├───rank
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───future
+│   │       │   │   ├───graph
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───graph
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───io
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_plugins
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───measure
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───metrics
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───morphology
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───registration
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───restoration
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───segmentation
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───transform
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───util
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───_shared
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───smmap
+│   │       │   ├───test
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───smmap-5.0.2.dist-info
+│   │       ├───sniffio
+│   │       │   ├───_tests
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───sniffio-1.3.1.dist-info
+│   │       ├───spandrel
+│   │       │   ├───architectures
+│   │       │   │   ├───ATD
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───Compact
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───CRAFT
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───DAT
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───DCTLSA
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───DITN
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───DnCNN
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───DRCT
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───DRUNet
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───ESRGAN
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───FBCNN
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───FFTformer
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───GFPGAN
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───GRL
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───HAT
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───IPT
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───KBNet
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───LaMa
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───MixDehazeNet
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───MMRealSR
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───NAFNet
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───OmniSR
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───PLKSR
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───RealCUGAN
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───RestoreFormer
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───RGT
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───SAFMN
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───SAFMNBCIE
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───SCUNet
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───SPAN
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───SwiftSRGAN
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───Swin2SR
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───SwinIR
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───Uformer
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───__arch_helpers
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───util
+│   │       │   │   ├───timm
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───__helpers
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───spandrel-0.3.4.dist-info
+│   │       ├───spandrel_extra_arches
+│   │       │   ├───architectures
+│   │       │   │   ├───AdaCode
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───CodeFormer
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───DDColor
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───FeMaSR
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───M3SNet
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───MAT
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───MIRNet2
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───MPRNet
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───Restormer
+│   │       │   │   │   ├───arch
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───SRFormer
+│   │       │   │       ├───arch
+│   │       │   │       │   └───__pycache__
+│   │       │   │       └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───spandrel_extra_arches-0.1.1.dist-info
+│   │       ├───starlette
+│   │       │   ├───middleware
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───starlette-0.26.1.dist-info
+│   │       │   └───licenses
+│   │       ├───sympy
+│   │       │   ├───algebras
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───assumptions
+│   │       │   │   ├───handlers
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───predicates
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───relation
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───benchmarks
+│   │       │   │   └───__pycache__
+│   │       │   ├───calculus
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───categories
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───codegen
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───combinatorics
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───concrete
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───core
+│   │       │   │   ├───benchmarks
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───crypto
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───diffgeom
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───discrete
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───external
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───functions
+│   │       │   │   ├───combinatorial
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───elementary
+│   │       │   │   │   ├───benchmarks
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───special
+│   │       │   │   │   ├───benchmarks
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───geometry
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───holonomic
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───integrals
+│   │       │   │   ├───benchmarks
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───interactive
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───liealgebras
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───logic
+│   │       │   │   ├───algorithms
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───utilities
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───matrices
+│   │       │   │   ├───benchmarks
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───expressions
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───multipledispatch
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───ntheory
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───parsing
+│   │       │   │   ├───autolev
+│   │       │   │   │   ├───test-examples
+│   │       │   │   │   │   ├───pydy-example-repo
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───_antlr
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───c
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───fortran
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───latex
+│   │       │   │   │   ├───lark
+│   │       │   │   │   │   ├───grammar
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───_antlr
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───physics
+│   │       │   │   ├───biomechanics
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───continuum_mechanics
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───control
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───hep
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───mechanics
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───optics
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───quantum
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───units
+│   │       │   │   │   ├───definitions
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───systems
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───vector
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───plotting
+│   │       │   │   ├───backends
+│   │       │   │   │   ├───matplotlibbackend
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───textbackend
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───intervalmath
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───pygletplot
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───polys
+│   │       │   │   ├───agca
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───benchmarks
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───domains
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───matrices
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───numberfields
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───printing
+│   │       │   │   ├───pretty
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───sandbox
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───series
+│   │       │   │   ├───benchmarks
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───sets
+│   │       │   │   ├───handlers
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───simplify
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───solvers
+│   │       │   │   ├───benchmarks
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───diophantine
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───ode
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───stats
+│   │       │   │   ├───sampling
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───strategies
+│   │       │   │   ├───branch
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───tensor
+│   │       │   │   ├───array
+│   │       │   │   │   ├───expressions
+│   │       │   │   │   │   ├───tests
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───testing
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───unify
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───utilities
+│   │       │   │   ├───mathml
+│   │       │   │   │   ├───data
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_compilation
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───vector
+│   │       │   │   ├───tests
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───sympy-1.14.0.dist-info
+│   │       │   └───licenses
+│   │       ├───taming_transformers-0.0.1.dist-info
+│   │       │   └───licenses
+│   │       ├───test
+│   │       │   ├───geometry
+│   │       │   │   └───__pycache__
+│   │       │   └───x
+│   │       │       └───__pycache__
+│   │       ├───tifffile
+│   │       │   └───__pycache__
+│   │       ├───tifffile-2025.5.10.dist-info
+│   │       │   └───licenses
+│   │       ├───timm
+│   │       │   ├───data
+│   │       │   │   ├───readers
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_info
+│   │       │   │   └───__pycache__
+│   │       │   ├───layers
+│   │       │   │   └───__pycache__
+│   │       │   ├───loss
+│   │       │   │   └───__pycache__
+│   │       │   ├───models
+│   │       │   │   ├───layers
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_pruned
+│   │       │   │   └───__pycache__
+│   │       │   ├───optim
+│   │       │   │   └───__pycache__
+│   │       │   ├───scheduler
+│   │       │   │   └───__pycache__
+│   │       │   ├───utils
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───timm-1.0.22.dist-info
+│   │       │   └───licenses
+│   │       ├───tokenizers
+│   │       │   ├───decoders
+│   │       │   │   └───__pycache__
+│   │       │   ├───implementations
+│   │       │   │   └───__pycache__
+│   │       │   ├───models
+│   │       │   │   └───__pycache__
+│   │       │   ├───normalizers
+│   │       │   │   └───__pycache__
+│   │       │   ├───pre_tokenizers
+│   │       │   │   └───__pycache__
+│   │       │   ├───processors
+│   │       │   │   └───__pycache__
+│   │       │   ├───tools
+│   │       │   │   └───__pycache__
+│   │       │   ├───trainers
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───tokenizers-0.13.3.dist-info
+│   │       ├───tomesd
+│   │       │   └───__pycache__
+│   │       ├───tomesd-0.1.3.dist-info
+│   │       ├───torch
+│   │       │   ├───accelerator
+│   │       │   │   └───__pycache__
+│   │       │   ├───amp
+│   │       │   │   └───__pycache__
+│   │       │   ├───ao
+│   │       │   │   ├───nn
+│   │       │   │   │   ├───intrinsic
+│   │       │   │   │   │   ├───modules
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   ├───qat
+│   │       │   │   │   │   │   ├───modules
+│   │       │   │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   ├───quantized
+│   │       │   │   │   │   │   ├───dynamic
+│   │       │   │   │   │   │   │   ├───modules
+│   │       │   │   │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   │   ├───modules
+│   │       │   │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───qat
+│   │       │   │   │   │   ├───dynamic
+│   │       │   │   │   │   │   ├───modules
+│   │       │   │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   ├───modules
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───quantizable
+│   │       │   │   │   │   ├───modules
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───quantized
+│   │       │   │   │   │   ├───dynamic
+│   │       │   │   │   │   │   ├───modules
+│   │       │   │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   ├───modules
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   ├───reference
+│   │       │   │   │   │   │   ├───modules
+│   │       │   │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───sparse
+│   │       │   │   │   │   ├───quantized
+│   │       │   │   │   │   │   ├───dynamic
+│   │       │   │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───ns
+│   │       │   │   │   ├───fx
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───pruning
+│   │       │   │   │   ├───scheduler
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───sparsifier
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───_experimental
+│   │       │   │   │   │   ├───activation_sparsifier
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   ├───data_scheduler
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   ├───data_sparsifier
+│   │       │   │   │   │   │   ├───lightning
+│   │       │   │   │   │   │   │   ├───callbacks
+│   │       │   │   │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   ├───pruner
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───quantization
+│   │       │   │   │   ├───backend_config
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───fx
+│   │       │   │   │   │   ├───_model_report
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───pt2e
+│   │       │   │   │   │   ├───representation
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───quantizer
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───autograd
+│   │       │   │   ├───_functions
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───backends
+│   │       │   │   ├───cpu
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───cuda
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───cudnn
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───cusparselt
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───kleidiai
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───mha
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───miopen
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───mkl
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───mkldnn
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───mps
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───nnpack
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───openmp
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───opt_einsum
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───quantized
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───xeon
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───xnnpack
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_coreml
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_nnapi
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───bin
+│   │       │   ├───compiler
+│   │       │   │   └───__pycache__
+│   │       │   ├───contrib
+│   │       │   │   └───__pycache__
+│   │       │   ├───cpu
+│   │       │   │   ├───amp
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───csrc
+│   │       │   │   └───inductor
+│   │       │   │       └───aoti_runtime
+│   │       │   ├───cuda
+│   │       │   │   ├───amp
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───distributed
+│   │       │   │   ├───algorithms
+│   │       │   │   │   ├───ddp_comm_hooks
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───model_averaging
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───_checkpoint
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───_comm_hooks
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───_optimizer_overlap
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───_quantization
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───autograd
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───checkpoint
+│   │       │   │   │   ├───_experimental
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───elastic
+│   │       │   │   │   ├───agent
+│   │       │   │   │   │   ├───server
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───events
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───metrics
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───multiprocessing
+│   │       │   │   │   │   ├───errors
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   ├───subprocess_handler
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───rendezvous
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───timer
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───utils
+│   │       │   │   │   │   ├───data
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───fsdp
+│   │       │   │   │   ├───_fully_shard
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───launcher
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───nn
+│   │       │   │   │   ├───api
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───jit
+│   │       │   │   │   │   ├───templates
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───optim
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───pipelining
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───rpc
+│   │       │   │   │   ├───_testing
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tensor
+│   │       │   │   │   ├───debug
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───experimental
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───parallel
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───_ops
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_composable
+│   │       │   │   │   ├───fsdp
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_shard
+│   │       │   │   │   ├───checkpoint
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───sharded_optim
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───sharded_tensor
+│   │       │   │   │   │   ├───_ops
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───sharding_plan
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───sharding_spec
+│   │       │   │   │   │   ├───chunk_sharding_spec_ops
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_sharded_tensor
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_sharding_spec
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_symmetric_memory
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_tensor
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_tools
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───distributions
+│   │       │   │   └───__pycache__
+│   │       │   ├───export
+│   │       │   │   ├───experimental
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───passes
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───pt2_archive
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───fft
+│   │       │   │   └───__pycache__
+│   │       │   ├───func
+│   │       │   │   └───__pycache__
+│   │       │   ├───futures
+│   │       │   │   └───__pycache__
+│   │       │   ├───fx
+│   │       │   │   ├───experimental
+│   │       │   │   │   ├───migrate_gradual_types
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───unification
+│   │       │   │   │   │   ├───multipledispatch
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───passes
+│   │       │   │   │   ├───backends
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───dialect
+│   │       │   │   │   │   ├───common
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───infra
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───tests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───utils
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───include
+│   │       │   │   ├───ATen
+│   │       │   │   │   ├───core
+│   │       │   │   │   │   ├───boxing
+│   │       │   │   │   │   │   └───impl
+│   │       │   │   │   │   ├───dispatch
+│   │       │   │   │   │   └───op_registration
+│   │       │   │   │   ├───cpu
+│   │       │   │   │   │   └───vec
+│   │       │   │   │   │       ├───sve
+│   │       │   │   │   │       ├───vec128
+│   │       │   │   │   │       ├───vec256
+│   │       │   │   │   │       │   ├───vsx
+│   │       │   │   │   │       │   └───zarch
+│   │       │   │   │   │       └───vec512
+│   │       │   │   │   ├───cuda
+│   │       │   │   │   │   ├───detail
+│   │       │   │   │   │   └───tunable
+│   │       │   │   │   ├───cudnn
+│   │       │   │   │   ├───detail
+│   │       │   │   │   ├───functorch
+│   │       │   │   │   ├───hip
+│   │       │   │   │   │   └───impl
+│   │       │   │   │   ├───metal
+│   │       │   │   │   ├───miopen
+│   │       │   │   │   ├───mps
+│   │       │   │   │   ├───native
+│   │       │   │   │   │   ├───ao_sparse
+│   │       │   │   │   │   │   └───quantized
+│   │       │   │   │   │   │       └───cpu
+│   │       │   │   │   │   ├───cpu
+│   │       │   │   │   │   ├───cuda
+│   │       │   │   │   │   ├───hip
+│   │       │   │   │   │   │   └───bgemm_kernels
+│   │       │   │   │   │   ├───kleidiai
+│   │       │   │   │   │   ├───mkldnn
+│   │       │   │   │   │   │   └───xpu
+│   │       │   │   │   │   │       └───detail
+│   │       │   │   │   │   ├───mps
+│   │       │   │   │   │   │   ├───kernels
+│   │       │   │   │   │   │   └───operations
+│   │       │   │   │   │   ├───mtia
+│   │       │   │   │   │   ├───nested
+│   │       │   │   │   │   ├───quantized
+│   │       │   │   │   │   │   ├───cpu
+│   │       │   │   │   │   │   └───cudnn
+│   │       │   │   │   │   ├───transformers
+│   │       │   │   │   │   │   ├───cuda
+│   │       │   │   │   │   │   │   ├───flash_attn
+│   │       │   │   │   │   │   │   └───mem_eff_attention
+│   │       │   │   │   │   │   │       ├───epilogue
+│   │       │   │   │   │   │   │       ├───gemm
+│   │       │   │   │   │   │   │       ├───iterators
+│   │       │   │   │   │   │   │       ├───kernels
+│   │       │   │   │   │   │   │       └───transform
+│   │       │   │   │   │   │   └───hip
+│   │       │   │   │   │   │       └───flash_attn
+│   │       │   │   │   │   │           └───ck
+│   │       │   │   │   │   └───utils
+│   │       │   │   │   ├───ops
+│   │       │   │   │   ├───quantized
+│   │       │   │   │   └───xpu
+│   │       │   │   │       └───detail
+│   │       │   │   ├───c10
+│   │       │   │   │   ├───core
+│   │       │   │   │   │   └───impl
+│   │       │   │   │   ├───cuda
+│   │       │   │   │   │   └───impl
+│   │       │   │   │   ├───macros
+│   │       │   │   │   ├───metal
+│   │       │   │   │   ├───mobile
+│   │       │   │   │   ├───test
+│   │       │   │   │   │   └───util
+│   │       │   │   │   ├───util
+│   │       │   │   │   └───xpu
+│   │       │   │   │       ├───impl
+│   │       │   │   │       └───test
+│   │       │   │   │           └───impl
+│   │       │   │   ├───caffe2
+│   │       │   │   │   ├───core
+│   │       │   │   │   ├───perfkernels
+│   │       │   │   │   ├───serialize
+│   │       │   │   │   └───utils
+│   │       │   │   │       └───threadpool
+│   │       │   │   ├───fmt
+│   │       │   │   ├───fp16
+│   │       │   │   ├───google
+│   │       │   │   │   └───protobuf
+│   │       │   │   │       ├───compiler
+│   │       │   │   │       │   ├───cpp
+│   │       │   │   │       │   ├───csharp
+│   │       │   │   │       │   ├───java
+│   │       │   │   │       │   ├───js
+│   │       │   │   │       │   ├───objectivec
+│   │       │   │   │       │   ├───php
+│   │       │   │   │       │   ├───python
+│   │       │   │   │       │   └───ruby
+│   │       │   │   │       ├───io
+│   │       │   │   │       ├───stubs
+│   │       │   │   │       └───util
+│   │       │   │   ├───kineto
+│   │       │   │   ├───legacy
+│   │       │   │   ├───mimalloc-2.2
+│   │       │   │   ├───oneapi
+│   │       │   │   │   └───dnnl
+│   │       │   │   ├───pybind11
+│   │       │   │   │   ├───conduit
+│   │       │   │   │   ├───detail
+│   │       │   │   │   ├───eigen
+│   │       │   │   │   └───stl
+│   │       │   │   └───torch
+│   │       │   │       ├───csrc
+│   │       │   │       │   ├───api
+│   │       │   │       │   │   └───include
+│   │       │   │       │   │       └───torch
+│   │       │   │       │   │           ├───data
+│   │       │   │       │   │           │   ├───dataloader
+│   │       │   │       │   │           │   ├───datasets
+│   │       │   │       │   │           │   ├───detail
+│   │       │   │       │   │           │   ├───samplers
+│   │       │   │       │   │           │   └───transforms
+│   │       │   │       │   │           ├───detail
+│   │       │   │       │   │           ├───nativert
+│   │       │   │       │   │           ├───nn
+│   │       │   │       │   │           │   ├───functional
+│   │       │   │       │   │           │   ├───modules
+│   │       │   │       │   │           │   │   └───container
+│   │       │   │       │   │           │   ├───options
+│   │       │   │       │   │           │   ├───parallel
+│   │       │   │       │   │           │   └───utils
+│   │       │   │       │   │           ├───optim
+│   │       │   │       │   │           │   └───schedulers
+│   │       │   │       │   │           ├───python
+│   │       │   │       │   │           └───serialize
+│   │       │   │       │   ├───autograd
+│   │       │   │       │   │   ├───functions
+│   │       │   │       │   │   ├───generated
+│   │       │   │       │   │   └───utils
+│   │       │   │       │   ├───cpu
+│   │       │   │       │   ├───cuda
+│   │       │   │       │   ├───distributed
+│   │       │   │       │   │   ├───autograd
+│   │       │   │       │   │   │   ├───context
+│   │       │   │       │   │   │   ├───engine
+│   │       │   │       │   │   │   ├───functions
+│   │       │   │       │   │   │   └───rpc_messages
+│   │       │   │       │   │   ├───c10d
+│   │       │   │       │   │   │   ├───control_collectives
+│   │       │   │       │   │   │   ├───control_plane
+│   │       │   │       │   │   │   ├───cuda
+│   │       │   │       │   │   │   ├───quantization
+│   │       │   │       │   │   │   └───symm_mem
+│   │       │   │       │   │   └───rpc
+│   │       │   │       │   │       ├───metrics
+│   │       │   │       │   │       ├───profiler
+│   │       │   │       │   │       └───testing
+│   │       │   │       │   ├───dynamo
+│   │       │   │       │   ├───export
+│   │       │   │       │   ├───functionalization
+│   │       │   │       │   ├───functorch
+│   │       │   │       │   ├───fx
+│   │       │   │       │   ├───inductor
+│   │       │   │       │   │   ├───aoti_eager
+│   │       │   │       │   │   ├───aoti_include
+│   │       │   │       │   │   ├───aoti_package
+│   │       │   │       │   │   ├───aoti_runner
+│   │       │   │       │   │   ├───aoti_runtime
+│   │       │   │       │   │   ├───aoti_torch
+│   │       │   │       │   │   │   ├───c
+│   │       │   │       │   │   │   └───generated
+│   │       │   │       │   │   └───cpp_wrapper
+│   │       │   │       │   │       └───device_internal
+│   │       │   │       │   ├───instruction_counter
+│   │       │   │       │   ├───jit
+│   │       │   │       │   │   ├───api
+│   │       │   │       │   │   ├───backends
+│   │       │   │       │   │   │   ├───coreml
+│   │       │   │       │   │   │   │   ├───cpp
+│   │       │   │       │   │   │   │   └───objc
+│   │       │   │       │   │   │   └───xnnpack
+│   │       │   │       │   │   │       ├───compiler
+│   │       │   │       │   │   │       ├───executor
+│   │       │   │       │   │   │       └───serialization
+│   │       │   │       │   │   ├───codegen
+│   │       │   │       │   │   │   ├───cuda
+│   │       │   │       │   │   │   ├───fuser
+│   │       │   │       │   │   │   │   ├───cpu
+│   │       │   │       │   │   │   │   └───cuda
+│   │       │   │       │   │   │   └───onednn
+│   │       │   │       │   │   ├───cuda
+│   │       │   │       │   │   ├───frontend
+│   │       │   │       │   │   ├───ir
+│   │       │   │       │   │   ├───mobile
+│   │       │   │       │   │   │   ├───compatibility
+│   │       │   │       │   │   │   ├───model_tracer
+│   │       │   │       │   │   │   ├───nnc
+│   │       │   │       │   │   │   └───train
+│   │       │   │       │   │   │       └───optim
+│   │       │   │       │   │   ├───operator_upgraders
+│   │       │   │       │   │   ├───passes
+│   │       │   │       │   │   │   ├───dbr_quantization
+│   │       │   │       │   │   │   ├───onnx
+│   │       │   │       │   │   │   │   └───pattern_conversion
+│   │       │   │       │   │   │   ├───quantization
+│   │       │   │       │   │   │   └───utils
+│   │       │   │       │   │   ├───python
+│   │       │   │       │   │   ├───runtime
+│   │       │   │       │   │   │   ├───interpreter
+│   │       │   │       │   │   │   └───static
+│   │       │   │       │   │   ├───serialization
+│   │       │   │       │   │   ├───tensorexpr
+│   │       │   │       │   │   │   └───operators
+│   │       │   │       │   │   └───testing
+│   │       │   │       │   ├───lazy
+│   │       │   │       │   │   ├───backend
+│   │       │   │       │   │   ├───core
+│   │       │   │       │   │   │   ├───internal_ops
+│   │       │   │       │   │   │   └───ops
+│   │       │   │       │   │   ├───generated
+│   │       │   │       │   │   ├───python
+│   │       │   │       │   │   └───ts_backend
+│   │       │   │       │   │       └───ops
+│   │       │   │       │   ├───monitor
+│   │       │   │       │   ├───mps
+│   │       │   │       │   ├───mtia
+│   │       │   │       │   │   └───profiler
+│   │       │   │       │   ├───multiprocessing
+│   │       │   │       │   ├───onnx
+│   │       │   │       │   ├───profiler
+│   │       │   │       │   │   ├───orchestration
+│   │       │   │       │   │   ├───python
+│   │       │   │       │   │   ├───standalone
+│   │       │   │       │   │   ├───stubs
+│   │       │   │       │   │   └───unwind
+│   │       │   │       │   ├───stable
+│   │       │   │       │   ├───tensor
+│   │       │   │       │   ├───utils
+│   │       │   │       │   └───xpu
+│   │       │   │       └───headeronly
+│   │       │   │           ├───core
+│   │       │   │           ├───cpu
+│   │       │   │           │   └───vec
+│   │       │   │           │       └───vec256
+│   │       │   │           ├───macros
+│   │       │   │           └───util
+│   │       │   ├───jit
+│   │       │   │   ├───mobile
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_passes
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───lib
+│   │       │   │   ├───libshm
+│   │       │   │   └───libshm_windows
+│   │       │   ├───linalg
+│   │       │   │   └───__pycache__
+│   │       │   ├───masked
+│   │       │   │   ├───maskedtensor
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───monitor
+│   │       │   │   └───__pycache__
+│   │       │   ├───mps
+│   │       │   │   └───__pycache__
+│   │       │   ├───mtia
+│   │       │   │   └───__pycache__
+│   │       │   ├───multiprocessing
+│   │       │   │   └───__pycache__
+│   │       │   ├───nested
+│   │       │   │   ├───_internal
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───nn
+│   │       │   │   ├───attention
+│   │       │   │   │   ├───experimental
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───backends
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───intrinsic
+│   │       │   │   │   ├───modules
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───qat
+│   │       │   │   │   │   ├───modules
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───quantized
+│   │       │   │   │   │   ├───dynamic
+│   │       │   │   │   │   │   ├───modules
+│   │       │   │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   ├───modules
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───modules
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───parallel
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───qat
+│   │       │   │   │   ├───dynamic
+│   │       │   │   │   │   ├───modules
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───modules
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───quantizable
+│   │       │   │   │   ├───modules
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───quantized
+│   │       │   │   │   ├───dynamic
+│   │       │   │   │   │   ├───modules
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───modules
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───_reference
+│   │       │   │   │   │   ├───modules
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───utils
+│   │       │   │   │   ├───_expanded_weights
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───numa
+│   │       │   │   └───__pycache__
+│   │       │   ├───onnx
+│   │       │   │   ├───ops
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_internal
+│   │       │   │   │   ├───exporter
+│   │       │   │   │   │   ├───_torchlib
+│   │       │   │   │   │   │   ├───ops
+│   │       │   │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───fx
+│   │       │   │   │   │   ├───passes
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───torchscript_exporter
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───optim
+│   │       │   │   ├───_multi_tensor
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───package
+│   │       │   │   ├───analyze
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───profiler
+│   │       │   │   └───__pycache__
+│   │       │   ├───quantization
+│   │       │   │   ├───fx
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───share
+│   │       │   │   └───cmake
+│   │       │   │       ├───ATen
+│   │       │   │       ├───Caffe2
+│   │       │   │       │   ├───Modules_CUDA_fix
+│   │       │   │       │   │   └───upstream
+│   │       │   │       │   │       └───FindCUDA
+│   │       │   │       │   └───public
+│   │       │   │       └───Torch
+│   │       │   ├───signal
+│   │       │   │   ├───windows
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───sparse
+│   │       │   │   └───__pycache__
+│   │       │   ├───special
+│   │       │   │   └───__pycache__
+│   │       │   ├───testing
+│   │       │   │   ├───_internal
+│   │       │   │   │   ├───codegen
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───data
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───distributed
+│   │       │   │   │   │   ├───nn
+│   │       │   │   │   │   │   ├───api
+│   │       │   │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   ├───rpc
+│   │       │   │   │   │   │   ├───examples
+│   │       │   │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   │   ├───jit
+│   │       │   │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   ├───_shard
+│   │       │   │   │   │   │   ├───sharded_tensor
+│   │       │   │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   ├───_tensor
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───generated
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───opinfo
+│   │       │   │   │   │   ├───definitions
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───optests
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───test_module
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───utils
+│   │       │   │   ├───backcompat
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───benchmark
+│   │       │   │   │   ├───examples
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───op_fuzzers
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───utils
+│   │       │   │   │   │   ├───valgrind_wrapper
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───bottleneck
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───data
+│   │       │   │   │   ├───datapipes
+│   │       │   │   │   │   ├───dataframe
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   ├───iter
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   ├───map
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   ├───utils
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───_utils
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───hipify
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───jit
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───model_dump
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───serialization
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tensorboard
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───viz
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_strobelight
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_sympy
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───xpu
+│   │       │   │   └───__pycache__
+│   │       │   ├───_awaits
+│   │       │   │   └───__pycache__
+│   │       │   ├───_C
+│   │       │   │   ├───_dynamo
+│   │       │   │   └───_export
+│   │       │   ├───_custom_op
+│   │       │   │   └───__pycache__
+│   │       │   ├───_C_flatbuffer
+│   │       │   ├───_decomp
+│   │       │   │   └───__pycache__
+│   │       │   ├───_dispatch
+│   │       │   │   └───__pycache__
+│   │       │   ├───_dynamo
+│   │       │   │   ├───backends
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───polyfills
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───repro
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───variables
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───_export
+│   │       │   │   ├───db
+│   │       │   │   │   ├───examples
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───passes
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───pass_infra
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───serde
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───_functorch
+│   │       │   │   ├───_activation_checkpointing
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_aot_autograd
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───_higher_order_ops
+│   │       │   │   └───__pycache__
+│   │       │   ├───_inductor
+│   │       │   │   ├───analysis
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───autoheuristic
+│   │       │   │   │   ├───artifacts
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───codegen
+│   │       │   │   │   ├───aoti_runtime
+│   │       │   │   │   ├───cuda
+│   │       │   │   │   │   ├───cutlass_lib_extensions
+│   │       │   │   │   │   │   ├───cutlass_mock_imports
+│   │       │   │   │   │   │   │   ├───cuda
+│   │       │   │   │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   │   │   ├───pydot
+│   │       │   │   │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   │   │   ├───scipy
+│   │       │   │   │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   │   └───__pycache__
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───cutedsl
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───mtia
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───rocm
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───xpu
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───compile_worker
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───fx_passes
+│   │       │   │   │   ├───serialized_patterns
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───kernel
+│   │       │   │   │   ├───flex
+│   │       │   │   │   │   ├───templates
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───package
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───runtime
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───template_heuristics
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───_lazy
+│   │       │   │   └───__pycache__
+│   │       │   ├───_library
+│   │       │   │   └───__pycache__
+│   │       │   ├───_logging
+│   │       │   │   └───__pycache__
+│   │       │   ├───_numpy
+│   │       │   │   ├───testing
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───_prims
+│   │       │   │   └───__pycache__
+│   │       │   ├───_prims_common
+│   │       │   │   └───__pycache__
+│   │       │   ├───_refs
+│   │       │   │   ├───linalg
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───nn
+│   │       │   │   │   ├───functional
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───special
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───_strobelight
+│   │       │   │   └───__pycache__
+│   │       │   ├───_subclasses
+│   │       │   │   └───__pycache__
+│   │       │   ├───_vendor
+│   │       │   │   ├───packaging
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───torch-2.9.1.dist-info
+│   │       ├───torchdiffeq
+│   │       │   ├───_impl
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───torchdiffeq-0.2.3.dist-info
+│   │       ├───torchgen
+│   │       │   ├───aoti
+│   │       │   │   └───__pycache__
+│   │       │   ├───api
+│   │       │   │   ├───types
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───dest
+│   │       │   │   └───__pycache__
+│   │       │   ├───operator_versions
+│   │       │   │   └───__pycache__
+│   │       │   ├───packaged
+│   │       │   │   ├───ATen
+│   │       │   │   │   ├───native
+│   │       │   │   │   └───templates
+│   │       │   │   └───autograd
+│   │       │   │       ├───templates
+│   │       │   │       └───__pycache__
+│   │       │   ├───selective_build
+│   │       │   │   └───__pycache__
+│   │       │   ├───static_runtime
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───torchmetrics
+│   │       │   ├───audio
+│   │       │   │   └───__pycache__
+│   │       │   ├───classification
+│   │       │   │   └───__pycache__
+│   │       │   ├───clustering
+│   │       │   │   └───__pycache__
+│   │       │   ├───detection
+│   │       │   │   └───__pycache__
+│   │       │   ├───functional
+│   │       │   │   ├───audio
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───classification
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───clustering
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───detection
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───image
+│   │       │   │   │   ├───dists_models
+│   │       │   │   │   ├───lpips_models
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───multimodal
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───nominal
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───pairwise
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───regression
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───retrieval
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───segmentation
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───shape
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───text
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───video
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───image
+│   │       │   │   └───__pycache__
+│   │       │   ├───multimodal
+│   │       │   │   └───__pycache__
+│   │       │   ├───nominal
+│   │       │   │   └───__pycache__
+│   │       │   ├───regression
+│   │       │   │   └───__pycache__
+│   │       │   ├───retrieval
+│   │       │   │   └───__pycache__
+│   │       │   ├───segmentation
+│   │       │   │   └───__pycache__
+│   │       │   ├───shape
+│   │       │   │   └───__pycache__
+│   │       │   ├───text
+│   │       │   │   └───__pycache__
+│   │       │   ├───utilities
+│   │       │   │   └───__pycache__
+│   │       │   ├───video
+│   │       │   │   └───__pycache__
+│   │       │   ├───wrappers
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───torchmetrics-1.8.2.dist-info
+│   │       │   └───licenses
+│   │       ├───torchsde
+│   │       │   ├───_brownian
+│   │       │   │   └───__pycache__
+│   │       │   ├───_core
+│   │       │   │   ├───methods
+│   │       │   │   │   ├───tableaus
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───torchsde-0.2.6.dist-info
+│   │       ├───torchvision
+│   │       │   ├───datasets
+│   │       │   │   ├───samplers
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───io
+│   │       │   │   └───__pycache__
+│   │       │   ├───models
+│   │       │   │   ├───detection
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───optical_flow
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───quantization
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───segmentation
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───video
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───ops
+│   │       │   │   └───__pycache__
+│   │       │   ├───transforms
+│   │       │   │   ├───v2
+│   │       │   │   │   ├───functional
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───tv_tensors
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───torchvision-0.24.1.dist-info
+│   │       ├───tqdm
+│   │       │   ├───contrib
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───tqdm-4.67.1.dist-info
+│   │       ├───training
+│   │       │   └───__pycache__
+│   │       ├───trampoline
+│   │       │   └───__pycache__
+│   │       ├───trampoline-0.1.2.dist-info
+│   │       ├───transformers
+│   │       │   ├───benchmark
+│   │       │   │   └───__pycache__
+│   │       │   ├───commands
+│   │       │   │   └───__pycache__
+│   │       │   ├───data
+│   │       │   │   ├───datasets
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───metrics
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───processors
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───generation
+│   │       │   │   └───__pycache__
+│   │       │   ├───kernels
+│   │       │   │   ├───deformable_detr
+│   │       │   │   │   ├───cpu
+│   │       │   │   │   └───cuda
+│   │       │   │   ├───rwkv
+│   │       │   │   └───yoso
+│   │       │   ├───models
+│   │       │   │   ├───albert
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───align
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───altclip
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───audio_spectrogram_transformer
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───auto
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───autoformer
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───bart
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───barthez
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───bartpho
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───beit
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───bert
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───bertweet
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───bert_generation
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───bert_japanese
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───bigbird_pegasus
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───big_bird
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───biogpt
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───bit
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───blenderbot
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───blenderbot_small
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───blip
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───blip_2
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───bloom
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───bort
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───bridgetower
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───byt5
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───camembert
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───canine
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───chinese_clip
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───clap
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───clip
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───clipseg
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───codegen
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───conditional_detr
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───convbert
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───convnext
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───convnextv2
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───cpm
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───cpmant
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───ctrl
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───cvt
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───data2vec
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───deberta
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───deberta_v2
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───decision_transformer
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───deformable_detr
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───deit
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───deta
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───detr
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───dialogpt
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───dinat
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───distilbert
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───dit
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───donut
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───dpr
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───dpt
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───efficientformer
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───efficientnet
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───electra
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───encoder_decoder
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───ernie
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───ernie_m
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───esm
+│   │       │   │   │   ├───openfold_utils
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───flaubert
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───flava
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───fnet
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───focalnet
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───fsmt
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───funnel
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───git
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───glpn
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───gpt2
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───gptj
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───gptsan_japanese
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───gpt_bigcode
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───gpt_neo
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───gpt_neox
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───gpt_neox_japanese
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───gpt_sw3
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───graphormer
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───groupvit
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───herbert
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───hubert
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───ibert
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───imagegpt
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───informer
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───jukebox
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───layoutlm
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───layoutlmv2
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───layoutlmv3
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───layoutxlm
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───led
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───levit
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───lilt
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───llama
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───longformer
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───longt5
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───luke
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───lxmert
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───m2m_100
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───marian
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───markuplm
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───mask2former
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───maskformer
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───mbart
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───mbart50
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───mctct
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───mega
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───megatron_bert
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───megatron_gpt2
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───mgp_str
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───mluke
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───mmbt
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───mobilebert
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───mobilenet_v1
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───mobilenet_v2
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───mobilevit
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───mobilevitv2
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───mpnet
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───mt5
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───mvp
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───nat
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───nezha
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───nllb
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───nllb_moe
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───nystromformer
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───oneformer
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───openai
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───open_llama
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───opt
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───owlvit
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───pegasus
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───pegasus_x
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───perceiver
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───phobert
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───pix2struct
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───plbart
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───poolformer
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───prophetnet
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───qdqbert
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───rag
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───realm
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───reformer
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───regnet
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───rembert
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───resnet
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───retribert
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───roberta
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───roberta_prelayernorm
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───roc_bert
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───roformer
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───rwkv
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───sam
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───segformer
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───sew
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───sew_d
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───speecht5
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───speech_encoder_decoder
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───speech_to_text
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───speech_to_text_2
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───splinter
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───squeezebert
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───swiftformer
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───swin
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───swin2sr
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───swinv2
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───switch_transformers
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───t5
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───table_transformer
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tapas
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tapex
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───timesformer
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───time_series_transformer
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───timm_backbone
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───trajectory_transformer
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───transfo_xl
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───trocr
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───tvlt
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───unispeech
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───unispeech_sat
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───upernet
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───van
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───videomae
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───vilt
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───vision_encoder_decoder
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───vision_text_dual_encoder
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───visual_bert
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───vit
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───vit_hybrid
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───vit_mae
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───vit_msn
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───wav2vec2
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───wav2vec2_conformer
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───wav2vec2_phoneme
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───wav2vec2_with_lm
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───wavlm
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───whisper
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───xglm
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───xlm
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───xlm_prophetnet
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───xlm_roberta
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───xlm_roberta_xl
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───xlnet
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───xmod
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───x_clip
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───yolos
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───yoso
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───onnx
+│   │       │   │   └───__pycache__
+│   │       │   ├───pipelines
+│   │       │   │   └───__pycache__
+│   │       │   ├───sagemaker
+│   │       │   │   └───__pycache__
+│   │       │   ├───tools
+│   │       │   │   └───__pycache__
+│   │       │   ├───utils
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───transformers-4.30.2.dist-info
+│   │       ├───typer
+│   │       │   └───__pycache__
+│   │       ├───typer_slim-0.20.0.dist-info
+│   │       │   └───licenses
+│   │       ├───typing_extensions-4.15.0.dist-info
+│   │       │   └───licenses
+│   │       ├───tzdata
+│   │       │   ├───zoneinfo
+│   │       │   │   ├───Africa
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───America
+│   │       │   │   │   ├───Argentina
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───Indiana
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───Kentucky
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   ├───North_Dakota
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───Antarctica
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───Arctic
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───Asia
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───Atlantic
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───Australia
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───Brazil
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───Canada
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───Chile
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───Etc
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───Europe
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───Indian
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───Mexico
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───Pacific
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───US
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───tzdata-2025.3.dist-info
+│   │       │   └───licenses
+│   │       │       └───licenses
+│   │       ├───urllib3
+│   │       │   ├───contrib
+│   │       │   │   ├───emscripten
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───http2
+│   │       │   │   └───__pycache__
+│   │       │   ├───util
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───urllib3-2.6.2.dist-info
+│   │       │   └───licenses
+│   │       ├───uvicorn
+│   │       │   ├───lifespan
+│   │       │   │   └───__pycache__
+│   │       │   ├───loops
+│   │       │   │   └───__pycache__
+│   │       │   ├───middleware
+│   │       │   │   └───__pycache__
+│   │       │   ├───protocols
+│   │       │   │   ├───http
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───websockets
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───supervisors
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───uvicorn-0.38.0.dist-info
+│   │       │   └───licenses
+│   │       ├───wcwidth
+│   │       │   └───__pycache__
+│   │       ├───wcwidth-0.2.14.dist-info
+│   │       │   └───licenses
+│   │       ├───websockets
+│   │       │   ├───extensions
+│   │       │   │   └───__pycache__
+│   │       │   ├───legacy
+│   │       │   │   └───__pycache__
+│   │       │   ├───sync
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───websockets-11.0.3.dist-info
+│   │       ├───wheel
+│   │       │   ├───cli
+│   │       │   │   └───__pycache__
+│   │       │   ├───vendored
+│   │       │   │   ├───packaging
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───wheel-0.45.1.dist-info
+│   │       ├───xformers
+│   │       │   ├───benchmarks
+│   │       │   │   ├───LRA
+│   │       │   │   │   ├───code
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───components
+│   │       │   │   ├───attention
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───flash_attn_3
+│   │       │   │   └───__pycache__
+│   │       │   ├───ops
+│   │       │   │   ├───fmha
+│   │       │   │   │   ├───_triton
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───_triton
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   ├───profiler
+│   │       │   │   └───__pycache__
+│   │       │   ├───sparse
+│   │       │   │   └───__pycache__
+│   │       │   ├───triton
+│   │       │   │   └───__pycache__
+│   │       │   ├───_flash_attn
+│   │       │   │   ├───cute
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───flash_attn_triton_amd
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───layers
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───losses
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───models
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───modules
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───ops
+│   │       │   │   │   ├───triton
+│   │       │   │   │   │   └───__pycache__
+│   │       │   │   │   └───__pycache__
+│   │       │   │   ├───utils
+│   │       │   │   │   └───__pycache__
+│   │       │   │   └───__pycache__
+│   │       │   └───__pycache__
+│   │       ├───xformers-0.0.33.post2.dist-info
+│   │       ├───yaml
+│   │       │   └───__pycache__
+│   │       ├───yarl
+│   │       │   └───__pycache__
+│   │       ├───yarl-1.22.0.dist-info
+│   │       │   └───licenses
+│   │       ├───_distutils_hack
+│   │       │   └───__pycache__
+│   │       ├───_yaml
+│   │       │   └───__pycache__
+│   │       └───__pycache__
+│   ├───Scripts
+│   ├───share
+│   │   └───man
+│   │       └───man1
+│   └───src
+│       └───taming-transformers
+│           ├───assets
+│           ├───configs
+│           ├───data
+│           │   ├───ade20k_images
+│           │   ├───ade20k_segmentations
+│           │   ├───coco_annotations_100
+│           │   │   ├───annotations
+│           │   │   ├───train2017
+│           │   │   └───val2017
+│           │   ├───coco_images
+│           │   ├───coco_segmentations
+│           │   ├───drin_depth
+│           │   │   ├───n01795545
+│           │   │   ├───n01819313
+│           │   │   ├───n01820546
+│           │   │   ├───n01828970
+│           │   │   ├───n01843065
+│           │   │   ├───n01847000
+│           │   │   ├───n02085782
+│           │   │   ├───n02086646
+│           │   │   ├───n02088466
+│           │   │   ├───n02089973
+│           │   │   ├───n02093256
+│           │   │   ├───n02096294
+│           │   │   ├───n02099601
+│           │   │   ├───n02099712
+│           │   │   ├───n02100877
+│           │   │   ├───n02101006
+│           │   │   ├───n02101556
+│           │   │   ├───n02102318
+│           │   │   ├───n02105505
+│           │   │   ├───n02110627
+│           │   │   └───n02111889
+│           │   ├───drin_images
+│           │   │   ├───n01795545
+│           │   │   ├───n01819313
+│           │   │   ├───n01820546
+│           │   │   ├───n01828970
+│           │   │   ├───n01843065
+│           │   │   ├───n01847000
+│           │   │   ├───n02085782
+│           │   │   ├───n02086646
+│           │   │   ├───n02088466
+│           │   │   ├───n02089973
+│           │   │   ├───n02093256
+│           │   │   ├───n02096294
+│           │   │   ├───n02099601
+│           │   │   ├───n02099712
+│           │   │   ├───n02100877
+│           │   │   ├───n02101006
+│           │   │   ├───n02101556
+│           │   │   ├───n02102318
+│           │   │   ├───n02105505
+│           │   │   ├───n02110627
+│           │   │   └───n02111889
+│           │   ├───open_images_annotations_100
+│           │   │   ├───train
+│           │   │   └───validation
+│           │   ├───sflckr_images
+│           │   │   ├───alaska_lakes
+│           │   │   ├───australia
+│           │   │   ├───black_forest
+│           │   │   ├───canada
+│           │   │   ├───carribean
+│           │   │   ├───cliff_ocean
+│           │   │   ├───desert
+│           │   │   ├───geysir
+│           │   │   ├───ireland
+│           │   │   ├───lakes
+│           │   │   ├───meadow
+│           │   │   ├───mongolia
+│           │   │   ├───newzealand_np
+│           │   │   ├───norway
+│           │   │   ├───swiss_landscape
+│           │   │   ├───swiss_mountains
+│           │   │   └───volcano
+│           │   └───sflckr_segmentations
+│           │       ├───alaska_lakes
+│           │       ├───australia
+│           │       ├───black_forest
+│           │       ├───canada
+│           │       ├───carribean
+│           │       ├───cliff_ocean
+│           │       ├───desert
+│           │       ├───geysir
+│           │       ├───ireland
+│           │       ├───lakes
+│           │       ├───meadow
+│           │       ├───mongolia
+│           │       ├───newzealand_np
+│           │       ├───norway
+│           │       ├───swiss_landscape
+│           │       ├───swiss_mountains
+│           │       └───volcano
+│           ├───scripts
+│           ├───taming
+│           │   ├───data
+│           │   │   └───conditional_builder
+│           │   ├───models
+│           │   └───modules
+│           │       ├───diffusionmodules
+│           │       ├───discriminator
+│           │       ├───losses
+│           │       ├───misc
+│           │       ├───transformer
+│           │       └───vqvae
+│           └───taming_transformers.egg-info
+└───__pycache__
+
+(venv) C:\Stable Diffusion A1111\stable-diffusion-webui>
